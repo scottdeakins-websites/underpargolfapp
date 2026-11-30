@@ -14,4 +14,8 @@
 /sitemap_products_1.xml  /sitemap.xml  301
 /sitemap_collections_1.xml  /sitemap.xml  301
 
+# Retired form previews
+/pages/join-preview-monthly  /pages/join-the-under-par-team-standard-monthly  301
+/pages/join-preview-annual  /pages/join-the-under-par-team-standard-annually  301
+
 # Posts not migrated yet: send to their topic page (302 until migrated)

@@ -16,10 +16,7 @@ no_cta: true
 <section style="padding-bottom:72px">
 <div class="wrap">
 <div class="form-wrap">
-<!-- MightyForms Section -->
-<div class="mighty-form" id="mf-38912022-fcc0-4143-8f4b-7d27cf5f3687"></div>
-<script async src="https://form.mightyforms.com/loader/v1/mightyforms.min.js"></script>
-<!-- End MightyForms Section -->
+{{SIGNUP_FORM_MONTHLY}}
 </div>
 <p class="fine" style="text-align:center">Wrong plan? <a href="/pages/join-today">Compare plans</a> · Questions? <a href="mailto:team@underpargolfapp.com">team@underpargolfapp.com</a></p>
 </div>
