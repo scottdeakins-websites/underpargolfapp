@@ -90,7 +90,7 @@ raw: true
 <tr><td>Results and personal-best tracking</td><td>✓</td><td>✓</td></tr>
 <tr><td>Your own coach, unlimited reviews</td><td>—</td><td>✓</td></tr>
 <tr><td>Swing, strategy and mindset feedback</td><td>—</td><td>✓</td></tr>
-<tr><td>Go Low Guarantee</td><td>—</td><td>✓</td></tr>
+<tr><td>Go Low Guarantee</td><td>✓</td><td>✓</td></tr>
 <tr><td>Availability</td><td>Open now</td><td>Full · <a href="{{WAITLIST}}">waitlist</a></td></tr>
 </tbody>
 </table>

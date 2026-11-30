@@ -102,8 +102,9 @@ featured:
 <h2>Pick the plan that fits</h2>
 <div class="vs vs-3" style="text-align:left">
 <div class="muted">
-<h3>Traditional Lesson</h3>
+<div class="plan-head"><h3>Traditional Lesson</h3></div>
 <div class="price">$99<small> / 1 hour</small></div>
+<p class="plan-sub">Paid one session at a time</p>
 <ul>
 <li>— One range session at a time</li>
 <li>— Limited contact between lessons</li>
@@ -111,30 +112,30 @@ featured:
 </ul>
 </div>
 <div class="featured">
-<div style="display:flex;justify-content:space-between;align-items:center"><h3 style="margin:0">App Plan</h3><span class="badge">AVAILABLE NOW</span></div>
+<div class="plan-head"><span class="badge">AVAILABLE NOW</span><h3>App Plan</h3></div>
 <div class="price">${{PRICE}}<small> / month</small></div>
-<p style="margin:-2px 0 0;font-weight:600">or ${{ANNUAL_PRICE}}/year (save $94)</p>
-<ul class="checklist" style="margin-bottom:28px">
-<li>Structured weekly practice plans</li>
-<li>Golf-specific fitness plan</li>
-<li>Video drills and on-demand sessions</li>
-<li>Results and personal-best tracking</li>
-<li>Does not include a personal coach</li>
+<p class="plan-sub">or ${{ANNUAL_PRICE}}/year (save $94)</p>
+<ul class="checklist">
+<li>Weekly practice plans</li>
+<li>Golf fitness plan</li>
+<li>Video drills on demand</li>
+<li>Personal-best tracking</li>
+<li>The Go Low Guarantee</li>
 </ul>
 <a class="btn" href="{{JOIN}}">Get Started</a>
 </div>
 <div class="plan is-full">
-<div style="display:flex;justify-content:space-between;align-items:center"><h3 style="margin:0">Full Access</h3><span class="full-tag">Currently Full</span></div>
+<div class="plan-head"><span class="full-tag">Currently Full</span><h3>Full Access</h3></div>
 <div class="price">${{FULL_PRICE}}<small> / month</small></div>
-<ul class="checklist" style="margin-bottom:28px">
+<p class="plan-sub">App plus your own coach</p>
+<ul class="checklist">
 <li>Everything in the App Plan</li>
-<li>Your own Under Par coach, unlimited reviews</li>
-<li>Plans built and adjusted by your coach</li>
-<li>Swing, strategy and mindset feedback</li>
+<li>Your own Under Par coach</li>
+<li>Plans built by your coach</li>
+<li>Unlimited swing reviews</li>
 <li>The Go Low Guarantee</li>
 </ul>
-<a class="btn btn-ghost" href="{{WAITLIST}}" style="display:block;text-align:center">Join the Full Access Waitlist</a>
-</div>
+<a class="btn btn-ghost" href="{{WAITLIST}}">Join the Waitlist</a>
 </div>
 </div>
 </section>
@@ -153,10 +154,10 @@ featured:
 <p style="margin-top:24px"><a href="/pages/player-testimonials">More Player Testimonials →</a></p>
 </div>
 <div class="guarantee">
-<p class="kicker">Full Access Coaching · The Go Low Guarantee</p>
+<p class="kicker">Every Plan · The Go Low Guarantee</p>
 <h2>Two strokes in six months, or the next six are free.</h2>
-<p style="color:var(--text-2)">Full Access members work one-on-one with an Under Par coach. After six months, if you haven't cut at least two strokes off your handicap, your next six months are on us. Full Access is ${{FULL_PRICE}}/month and currently full.</p>
-<a class="btn" href="{{WAITLIST}}">Join the Waitlist</a>
+<p style="color:var(--text-2)">Every Under Par plan comes with it. After six months, if you haven't cut at least two strokes off your handicap, your next six months are on us.</p>
+<a class="btn" href="{{JOIN}}">See Plans</a>
 </div>
 </div>
 </section>

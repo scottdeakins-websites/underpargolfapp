@@ -307,3 +307,16 @@ details p{margin:10px 0 0;color:var(--text-2)}
 .form-done{text-align:center;padding:24px 8px}
 @media (max-width:700px){.up-form .row2,.up-form .row3,.rate-grid{grid-template-columns:1fr}.form-nav .btn{flex:1;text-align:center}}
 .up-form [hidden],.form-done[hidden],.up-form[hidden]{display:none!important}
+/* Plan cards: equal height, buttons pinned to the bottom, one-line rows */
+.vs-3>div{display:flex;flex-direction:column}
+.vs-3 .plan-head{display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-height:58px;justify-content:flex-end}
+.vs-3 .plan-head h3{margin:0;white-space:nowrap}
+.vs-3 .plan-head .badge,.vs-3 .plan-head .full-tag{white-space:nowrap}
+.vs-3 .price{white-space:nowrap}
+.vs-3 .plan-sub{margin:0;min-height:1.6em;white-space:nowrap;font-size:15px;color:var(--muted)}
+.vs .featured .plan-sub{color:#0C110E;font-weight:600}
+.vs-3 .checklist,.vs-3 ul{margin:20px 0 28px}
+.vs-3 .checklist li{padding:11px 0 11px 30px;line-height:1.35}
+.vs-3 .checklist li:before{top:16px}
+.vs-3>div>.btn{margin-top:auto;display:block;text-align:center;white-space:nowrap}
+@media (max-width:420px){.vs-3 .plan-sub{white-space:normal}}
