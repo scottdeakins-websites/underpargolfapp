@@ -129,8 +129,8 @@ featured:
 <div class="price">${{FULL_PRICE}}<small> / month</small></div>
 <p class="plan-sub">App plus your own coach</p>
 <ul class="checklist">
-<li>Everything in the App Plan</li>
-<li>Your own Under Par coach</li>
+<li>All App Plan features</li>
+<li>Your own coach</li>
 <li>Plans built by your coach</li>
 <li>Unlimited swing reviews</li>
 <li>The Go Low Guarantee</li>

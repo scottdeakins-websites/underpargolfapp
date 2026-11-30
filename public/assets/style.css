@@ -320,3 +320,5 @@ details p{margin:10px 0 0;color:var(--text-2)}
 .vs-3 .checklist li:before{top:16px}
 .vs-3>div>.btn{margin-top:auto;display:block;text-align:center;white-space:nowrap}
 @media (max-width:420px){.vs-3 .plan-sub{white-space:normal}}
+.vs-3>div{padding:30px 28px}
+.vs-3 .checklist li{font-size:15.5px}
