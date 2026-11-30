@@ -30,8 +30,6 @@ https://offer.underpargolfapp.com/*  https://underpargolfapp.com/:splat  301!
 /pages/successful-sign-up  /pages/app-guide  301
 /pages/secret-to-better-golf  /pages/download  301
 /pages/pro-putting-hack  /pages/download  301
-/pages/golf-workout-program  /pages/workout  302
-/pages/junior-golfer-practice-plan  /blogs/the-blog/high-school-golf-practice-plan  302
 /blogs/:blog/tagged/*  /blogs/:blog  301
 
 # Retired form previews
@@ -65,14 +63,6 @@ https://offer.underpargolfapp.com/*  https://underpargolfapp.com/:splat  301!
 /cdn/shop/files/5_Things_I_Learned_Working_with_a_Sports_Psychologist.jpeg  /assets/img/5_Things_I_Learned_Working_with_a_Sports_Psychologist.webp  301
 /cdn/shop/files/5_Things_I_Learned_Working_with_a_Sports_Psychologist.png  /assets/img/5_Things_I_Learned_Working_with_a_Sports_Psychologist.webp  301
 /cdn/shop/files/5_Things_I_Learned_Working_with_a_Sports_Psychologist.webp  /assets/img/5_Things_I_Learned_Working_with_a_Sports_Psychologist.webp  301
-/cdn/shop/articles/AdobeStock_138247047.jpg  /assets/img/AdobeStock_138247047.webp  301
-/cdn/shop/articles/AdobeStock_138247047.jpeg  /assets/img/AdobeStock_138247047.webp  301
-/cdn/shop/articles/AdobeStock_138247047.png  /assets/img/AdobeStock_138247047.webp  301
-/cdn/shop/articles/AdobeStock_138247047.webp  /assets/img/AdobeStock_138247047.webp  301
-/cdn/shop/files/AdobeStock_138247047.jpg  /assets/img/AdobeStock_138247047.webp  301
-/cdn/shop/files/AdobeStock_138247047.jpeg  /assets/img/AdobeStock_138247047.webp  301
-/cdn/shop/files/AdobeStock_138247047.png  /assets/img/AdobeStock_138247047.webp  301
-/cdn/shop/files/AdobeStock_138247047.webp  /assets/img/AdobeStock_138247047.webp  301
 /cdn/shop/articles/AdobeStock_246669651.jpg  /assets/img/AdobeStock_246669651.webp  301
 /cdn/shop/articles/AdobeStock_246669651.jpeg  /assets/img/AdobeStock_246669651.webp  301
 /cdn/shop/articles/AdobeStock_246669651.png  /assets/img/AdobeStock_246669651.webp  301
@@ -601,3 +591,11 @@ https://offer.underpargolfapp.com/*  https://underpargolfapp.com/:splat  301!
 /cdn/shop/files/ak5fequfnwzfr4rnxpj0.jpeg  /assets/img/ak5fequfnwzfr4rnxpj0.gif  301
 /cdn/shop/files/ak5fequfnwzfr4rnxpj0.png  /assets/img/ak5fequfnwzfr4rnxpj0.gif  301
 /cdn/shop/files/ak5fequfnwzfr4rnxpj0.webp  /assets/img/ak5fequfnwzfr4rnxpj0.gif  301
+/cdn/shop/articles/golf-ball-position-chart-irons-driver.jpg  /assets/img/golf-ball-position-chart-irons-driver.webp  301
+/cdn/shop/articles/golf-ball-position-chart-irons-driver.jpeg  /assets/img/golf-ball-position-chart-irons-driver.webp  301
+/cdn/shop/articles/golf-ball-position-chart-irons-driver.png  /assets/img/golf-ball-position-chart-irons-driver.webp  301
+/cdn/shop/articles/golf-ball-position-chart-irons-driver.webp  /assets/img/golf-ball-position-chart-irons-driver.webp  301
+/cdn/shop/files/golf-ball-position-chart-irons-driver.jpg  /assets/img/golf-ball-position-chart-irons-driver.webp  301
+/cdn/shop/files/golf-ball-position-chart-irons-driver.jpeg  /assets/img/golf-ball-position-chart-irons-driver.webp  301
+/cdn/shop/files/golf-ball-position-chart-irons-driver.png  /assets/img/golf-ball-position-chart-irons-driver.webp  301
+/cdn/shop/files/golf-ball-position-chart-irons-driver.webp  /assets/img/golf-ball-position-chart-irons-driver.webp  301

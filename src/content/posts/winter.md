@@ -41,9 +41,11 @@ The off-season is when good golfers get better. There's no score to protect, so 
 
 **Play a round.** Simulate a course you'll play in the spring. Use your full routine on every shot and keep score honestly.
 
+Want every session mapped out? Follow the [golf simulator practice plan](/blogs/the-blog/3-strategies-to-maximize-your-golf-simulator-practice): six scored drills and a weekly routine.
+
 ## The gym
 
-Winter is when you build the strength and mobility that turn into speed in April. Focus on the [5 muscle groups golfers need](/blogs/fitness-for-golfers/5-muscle-groups-to-focus-on-to-maximize-your-golf-fitness) two or three days a week, plus a daily mobility routine for hips and shoulders.
+Winter is when you build the strength and mobility that turn into speed in April. Focus on the [5 muscle groups golfers need](/blogs/fitness-for-golfers/5-muscle-groups-to-focus-on-to-maximize-your-golf-fitness) two or three days a week, plus a daily mobility routine for hips and shoulders. For a ready-made plan, use the free 4-week [golf workout program](/pages/golf-workout-program).
 
 ## When spring comes
 

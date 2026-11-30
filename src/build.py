@@ -213,6 +213,21 @@ SOCIAL = [("Facebook", "https://www.facebook.com/Under-Par-Performance-Golf-1020
            '<path d="M4.98 3.5a2.5 2.5 0 11-.01 5 2.5 2.5 0 01.01-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/>')]
 
 
+IOS_APP = "https://apps.apple.com/us/app/under-par-performance-golf/id1671714766"
+ANDROID_APP = "https://play.google.com/store/apps/details?id=io.everfit.wlunderparperformancegolf"
+APPLE_SVG = '<svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>'
+PLAY_SVG = '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4 2.6c-.3.3-.5.8-.5 1.4v16c0 .6.2 1.1.5 1.4l9-9.4-9-9.4zm10.4 10.8 2.6 2.7-11 6.3 8.4-9zm3.9-4.2 3 1.7c.9.5.9 1.8 0 2.3l-3 1.7-2.9-2.9 2.9-2.8zM6 1.6l11 6.3-2.6 2.7L6 1.6z"/></svg>'
+
+
+def app_links(note=True):
+    note_html = ('<p class="app-note">The app is free to download, but you need an Under Par plan to log in. '
+                 f'<a href="{JOIN}">Sign up first</a>, then sign in with the email you used.</p>') if note else ""
+    return (f'<div class="app-links"><div class="app-btns">'
+            f'<a class="app-btn" href="{IOS_APP}" rel="noopener">{APPLE_SVG}<span><small>Download on the</small>App Store</span></a>'
+            f'<a class="app-btn" href="{ANDROID_APP}" rel="noopener">{PLAY_SVG}<span><small>Get it on</small>Google Play</span></a>'
+            f'</div>{note_html}</div>')
+
+
 def author_box(key):
     a = AUTHORS.get(key)
     if not a:
@@ -255,7 +270,9 @@ ORG = {"@type": "Organization", "@id": SITE + "/#org", "name": "Under Par Golf",
                    "addressCountry": "US"},
        "sameAs": ["https://twitter.com/UnderParCoach",
                   "https://www.facebook.com/Under-Par-Performance-Golf-102095152341941",
-                  "https://www.linkedin.com/company/78333110/"]}
+                  "https://www.linkedin.com/company/78333110/",
+                  "https://apps.apple.com/us/app/under-par-performance-golf/id1671714766",
+                  "https://play.google.com/store/apps/details?id=io.everfit.wlunderparperformancegolf"]}
 AUTHORS = {
     "scott": {"name": "Scott Deakins", "role": "Founder and Coach, Under Par Golf", "url": "/pages/coaches",
               "image": "/assets/img/Screen_Shot_2022-05-07_at_11.07.53_AM.webp",
@@ -358,7 +375,7 @@ def render(text):
             .replace("{{FULL_PRICE}}", str(FULL_PRICE)).replace("{{WAITLIST}}", WAITLIST)
             .replace("{{FULL_ACCESS}}", FULL_NOTE).replace("{{CDN}}", SHOP).replace("{{ART}}", ART).replace("{{SIGNUP_HOOK}}", SIGNUP_HOOK).replace("{{WAITLIST_HOOK}}", WAITLIST_HOOK).replace("{{STRIPE_MONTHLY}}", STRIPE_MONTHLY).replace("{{STRIPE_ANNUAL}}", STRIPE_ANNUAL)
             .replace("{{SIGNUP_FORM_MONTHLY}}", signup_form("monthly")).replace("{{SIGNUP_FORM_ANNUAL}}", signup_form("annual"))
-            .replace("{{WAITLIST_FORM}}", waitlist_form()))
+            .replace("{{WAITLIST_FORM}}", waitlist_form()).replace("{{APP_LINKS}}", app_links()).replace("{{APP_LINKS_PLAIN}}", app_links(False)))
 
 
 def build():
@@ -384,6 +401,11 @@ def build():
         trail = [("Home", "/")] + ([(p["crumb"], p["path"])] if p["path"] != "/" else [])
         schema = {"@context": "https://schema.org", "@graph": ([WEBSITE] if p["path"] == "/" else []) + [ORG, SERVICE, crumbs(trail)] + p.get("schema", [])}
         body = render(p["html"])
+        if p.get("faq"):
+            body += '<h2>Common questions</h2>' + "".join(
+                f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in p["faq"].items())
+            schema["@graph"].append({"@type": "FAQPage", "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p["faq"].items()]})
         if p.get("featured"):
             picks = [x for f in p["featured"] for x in posts if x["path"] == f]
             body = body.replace("<!--LATEST-->", '<div class="post-grid">' + "".join(card(x) for x in picks) + "</div>")
@@ -420,7 +442,7 @@ def build():
     for p in posts:
         name = CATEGORIES[p["category"]][0]
         trail = [("Home", "/"), ("Blog", "/pages/blog"), (name, f"/blogs/{p['category']}"), (p["title"], p["path"])]
-        art = {"@type": "BlogPosting", "headline": p["title"], **({"image": SITE + p["image"]} if p.get("image") else {}), "description": p["description"],
+        art = {"@type": "BlogPosting", "headline": p["title"], **({"image": {"@type": "ImageObject", "url": SITE + p["image"], "caption": p.get("image_alt", p["title"])}} if p.get("image") else {}), "description": p["description"],
                "datePublished": str(p["date"]), "dateModified": str(p["updated"]),
                "author": ({"@type": "Person", "name": AUTHORS[p["author"]]["name"], "jobTitle": AUTHORS[p["author"]]["role"],
                            "url": SITE + AUTHORS[p["author"]]["url"], "worksFor": {"@id": SITE + "/#org"}}
@@ -443,7 +465,7 @@ def build():
         doc += f"""<article class="wrap post">
 <p class="crumbs"><a href="/pages/blog">Blog</a> / <a href="/blogs/{p['category']}">{name}</a></p>
 <h1>{esc(p['title'])}</h1>
-{f'<img class="post-hero" src="{esc(p["image"])}" alt="{esc(p.get("image_alt", p["title"]))}">' if p.get("image") else ""}
+{f'<img class="post-hero{' is-chart' if p.get('image_fit') == 'contain' else ''}" src="{esc(p["image"])}" alt="{esc(p.get("image_alt", p["title"]))}">' if p.get("image") else ""}
 <p class="post-meta">{f'By <a href="{AUTHORS[p["author"]]["url"]}">{AUTHORS[p["author"]]["name"]}</a>' if p.get("author") in AUTHORS else "Under Par Coaching Team"} · Updated <time datetime="{p['updated']}">{updated}</time> · {max(2, round(p['words'] / 230))} min read</p>
 <div class="prose">{render(p['html'])}{faq_html}</div>
 {author_box(p.get("author"))}
@@ -482,8 +504,6 @@ def build():
              "/pages/successful-sign-up  /pages/app-guide  301",
              "/pages/secret-to-better-golf  /pages/download  301",
              "/pages/pro-putting-hack  /pages/download  301",
-             "/pages/golf-workout-program  /pages/workout  302",
-             "/pages/junior-golfer-practice-plan  /blogs/the-blog/high-school-golf-practice-plan  302",
              "/blogs/:blog/tagged/*  /blogs/:blog  301",
              "", "# Retired form previews", f"/pages/join-preview-monthly  {MONTHLY_URL}  301", f"/pages/join-preview-annual  {ANNUAL_URL}  301",
              "", "# Posts not migrated yet: send to their topic page (302 until migrated)"]

@@ -84,6 +84,11 @@ schema:
 </ul>
 </div>
 
+<div class="app-strip">
+<div><p class="kicker">On iPhone and Android</p><h3>Your plan lives in the Under Par app</h3></div>
+{{APP_LINKS}}
+</div>
+
 <div class="faq">
 <p class="kicker">FAQ</p>
 <h2>The work pays off. <em>Here's how.</em></h2>

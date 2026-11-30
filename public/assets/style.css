@@ -364,3 +364,19 @@ details p{margin:10px 0 0;color:var(--text-2)}
 .author-role{margin:4px 0 8px;color:var(--lime);font-size:14px;font-weight:600}
 .author-box p:last-child{margin:0;color:var(--text-2);font-size:15px;line-height:1.55}
 .post-meta a{color:inherit}
+/* App store buttons */
+.app-links{margin:24px 0}
+.app-btns{display:flex;flex-wrap:wrap;gap:12px}
+.app-btn{display:inline-flex;align-items:center;gap:10px;padding:10px 20px 10px 16px;border-radius:14px;background:#000;color:#fff;border:1px solid var(--line-2);text-decoration:none;line-height:1.1;font-weight:700;font-size:19px}
+.app-btn small{display:block;font-size:11px;font-weight:500;letter-spacing:.02em;opacity:.85}
+.app-btn:hover{border-color:var(--lime)}
+.prose .app-btn{color:#fff;text-decoration:none}
+.app-note{margin:12px 0 0;font-size:14px;color:var(--muted)}
+.app-links.center .app-btns{justify-content:center}
+.app-links.center .app-note{text-align:center}
+.app-strip{max-width:904px;margin:24px auto 0;display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center;justify-content:space-between;padding:26px 36px;border:1px dashed var(--line-2);border-radius:24px}
+.app-strip h3{margin:0;font-size:24px}
+.app-strip .kicker{margin:0 0 6px}
+.app-strip .app-links{margin:0;max-width:420px}
+.steps .app-links{margin:14px 0 0}
+.post-hero.is-chart{aspect-ratio:auto;object-fit:contain;height:auto}

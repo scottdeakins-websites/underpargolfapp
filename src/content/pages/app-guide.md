@@ -16,6 +16,12 @@ description: "How the Under Par golf coaching app works. Today tab, practice and
 
 Your practice plan, workouts, drills and results all live in one place. Coach features (inbox and feedback) are part of [Unlimited Coaching](/pages/wait-list).
 
+## Get the app
+
+The Under Par app is on iPhone and Android.
+
+{{APP_LINKS}}
+
 ## The tabs
 
 | Tab | What's there |
