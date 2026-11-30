@@ -74,4 +74,4 @@ Compare your practice scores and your round stats every two weeks. If your up-an
 
 ## The part a plan can't do on its own
 
-Steps 1 and 5 are where most golfers get stuck. Reading your own stats honestly is hard, and so is knowing which drill fixes which problem. With Under Par Full Access, a coach builds the plan from your stats, reviews every session and changes it as your scores change. Full Access is currently full; the App Plan gives you structured practice and fitness plans from $39/month.
+Steps 1 and 5 are where most golfers get stuck. Reading your own stats honestly is hard, and so is knowing which drill fixes which problem. With Under Par Unlimited Coaching, a coach builds the plan from your stats, reviews every session and changes it as your scores change. Unlimited Coaching is currently full; the App Plan gives you structured practice and fitness plans from $39/month.

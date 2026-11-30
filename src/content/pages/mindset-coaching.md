@@ -1,14 +1,14 @@
 ---
 path: "/pages/mindset-coaching"
 crumb: "Mindset Coaching"
-title: "Golf Mental Game & Mindset Coaching (Full Access) | Under Par"
-description: "Mindset coaching with Under Par Full Access: confidence, pre-shot and post-shot routines, and performing under pressure. Currently full; join the waitlist."
+title: "Golf Mental Game & Mindset Coaching (Unlimited Coaching) | Under Par"
+description: "Mindset coaching with Under Par Unlimited Coaching: confidence, pre-shot and post-shot routines, and performing under pressure. Currently full; join the waitlist."
 raw: true
 ---
 <section class="photo-band" style="min-height:560px">
 <img src="/assets/img/Under_Par_-_Mindset_Hero.webp" alt="Golfer holding his finish">
 <div class="wrap">
-<span class="pill-tag">Mindset Coaching · Full Access</span>
+<span class="pill-tag">Mindset Coaching · Unlimited Coaching</span>
 <h1>Confidence + practice <em>= results</em></h1>
 <p class="lede">Confidence leads to good shots. Good shots lead to club twirls. Club twirls lead to swagger.</p>
 </div>

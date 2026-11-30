@@ -193,7 +193,7 @@ b.addEventListener('click',function(){{var o=b.getAttribute('aria-expanded')==='
 
 def cta_band(heading="Ready to <em>Go Low?</em>", text=None):
     text = text or (f"Structured practice and golf fitness plans in the Under Par app, from ${PRICE} a month. "
-                    f"Want a personal coach? Full Access coaching (${FULL_PRICE}/month) is currently full, so join the waitlist.")
+                    f"Want a personal coach? Unlimited Coaching (${FULL_PRICE}/month) is currently full, so join the waitlist.")
     return f"""<section class="cta-band">
 <div class="wrap">
 <h2>{heading}</h2>
@@ -218,8 +218,12 @@ def footer():
 <footer class="site-foot">
 <div class="wrap foot-grid">
 <div class="foot-brand"><a class="brand" href="/">{LOGO_IMG}</a>
-<p>Golf practice and fitness plans in the Under Par app, plus Full Access coaching for players who want a coach in their corner.</p>
-<p>121 N. Wayne Avenue, Suite 201<br>Wayne, PA 19087<br><a href="mailto:team@underpargolfapp.com">team@underpargolfapp.com</a></p>
+<p class="foot-tag">Put in the work. <em>Go low.</em></p>
+<p class="foot-blurb">Golf practice and fitness plans in the Under Par app, plus Unlimited Coaching for players who want a coach in their corner.</p>
+<div class="foot-contact">
+<a href="https://maps.google.com/?q=121+N.+Wayne+Avenue,+Suite+201,+Wayne,+PA+19087" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>121 N. Wayne Avenue, Suite 201<br>Wayne, PA 19087</span></a>
+<a href="mailto:team@underpargolfapp.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>team@underpargolfapp.com</span></a>
+</div>
 <div class="social">{"".join(f'<a href="{u}" aria-label="{n}" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">{p}</svg></a>' for n, u, p in SOCIAL)}</div></div>
 <div><h3>Coaching</h3><a href="/pages/practice-plan">Practice Plan</a><a href="/pages/workout">Golf Workouts</a><a href="/pages/swing-coaching">Swing Coaching</a><a href="/pages/playing-strategies">Playing Strategy</a><a href="/pages/mindset-coaching">Mindset Coaching</a><a href="/pages/app-guide">The App</a></div>
 <div><h3>Learn</h3>{cats}<a href="/pages/download">Free Practice Sessions</a></div>
@@ -246,7 +250,7 @@ SERVICE = {"@type": "Service", "name": "Under Par golf practice and fitness plan
                 "description": "Online practice and fitness plans in the Under Par app, billed monthly"},
                {"@type": "Offer", "name": "App plan, annual", "price": str(ANNUAL_PRICE), "priceCurrency": "USD",
                 "description": "Online practice and fitness plans in the Under Par app, billed yearly"},
-               {"@type": "Offer", "name": "Full Access coaching", "price": str(FULL_PRICE), "priceCurrency": "USD",
+               {"@type": "Offer", "name": "Unlimited Coaching", "price": str(FULL_PRICE), "priceCurrency": "USD",
                 "availability": "https://schema.org/OutOfStock",
                 "description": "Personal coaching plus practice and fitness plans. Currently full; waitlist open."}]}
 
@@ -262,8 +266,8 @@ def write(path, doc):
     target.write_text(doc)
 
 
-FULL_NOTE = (f'<div class="callout full-note"><p><strong>Personal coaching is part of Full Access, our full monthly coaching plan (${FULL_PRICE}/month) with unlimited reviews from your coach. It is currently full.</strong> The ${PRICE}/month app plan includes the online practice and fitness plans, '
-             f'not access to a coach. <a href="{WAITLIST}">Join the Full Access waitlist</a>.</p></div>')
+FULL_NOTE = (f'<div class="callout full-note"><p><strong>Personal coaching is part of Unlimited Coaching, our full monthly coaching plan (${FULL_PRICE}/month) with unlimited reviews from your coach. It is currently full.</strong> The ${PRICE}/month app plan includes the online practice and fitness plans, '
+             f'not access to a coach. <a href="{WAITLIST}">Join the Unlimited Coaching waitlist</a>.</p></div>')
 
 
 SKILLS = [("driver", "Driver"), ("fairway_woods_hybrids", "Fairway Woods / Hybrids"), ("irons", "Irons"), ("wedges", "Wedges"),
@@ -318,10 +322,10 @@ def waitlist_form():
 <label>What do you want to work on with a coach? <span class="opt">(optional)</span><textarea name="goals" rows="3"></textarea></label>
 <label class="trap" aria-hidden="true">Company<input name="company" tabindex="-1" autocomplete="off"></label>
 <p class="form-error" role="alert" hidden></p>
-<div class="form-nav"><button type="submit" class="btn submit">Join the Full Access Waitlist</button></div>
+<div class="form-nav"><button type="submit" class="btn submit">Join the Unlimited Coaching Waitlist</button></div>
 </form>
 <div id="waitlist-done" class="form-done" hidden><p class="kicker">You're on the list</p><h2>Thanks, <span class="who"></span>.</h2>
-<p>We'll email you as soon as a Full Access spot opens. In the meantime, the <a href="/pages/join-today">App Plan</a> gets you practice and fitness plans today from ${PRICE}/month.</p></div>
+<p>We'll email you as soon as a Unlimited Coaching spot opens. In the meantime, the <a href="/pages/join-today">App Plan</a> gets you practice and fitness plans today from ${PRICE}/month.</p></div>
 <script src="/assets/forms.js" defer></script>"""
 
 
@@ -418,7 +422,7 @@ def build():
 <p class="post-meta">Under Par Coaching Team · Updated <time datetime="{p['updated']}">{updated}</time> · {max(2, round(p['words'] / 230))} min read</p>
 <div class="prose">{render(p['html'])}{faq_html}</div>
 <aside class="coach-note"><h2>Want sessions like this every week?</h2>
-<p>The Under Par app gives you structured practice and golf fitness plans with video drills and results tracking, from ${PRICE} a month. Personal coaching is our Full Access plan (${FULL_PRICE}/month), currently full with a waitlist.</p>
+<p>The Under Par app gives you structured practice and golf fitness plans with video drills and results tracking, from ${PRICE} a month. Personal coaching is our Unlimited Coaching plan (${FULL_PRICE}/month), currently full with a waitlist.</p>
 <a class="btn" href="{JOIN}">See Plans</a></aside>
 </article>
 <section class="wrap related"><h2>Keep reading</h2><div class="post-grid">{"".join(card(x) for x in related)}</div></section>

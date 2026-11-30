@@ -2,7 +2,7 @@
 path: "/"
 crumb: "Home"
 title: "Golf Practice & Fitness Plans App from $39/Month | Under Par Performance Golf"
-description: "Structured golf practice plans and golf fitness plans in the Under Par app, from $39 a month. Full Access personal coaching ($199/month) is currently full; join the waitlist."
+description: "Structured golf practice plans and golf fitness plans in the Under Par app, from $39 a month. Unlimited Coaching personal coaching ($199/month) is currently full; join the waitlist."
 raw: true
 featured:
   - /blogs/the-blog/best-1-hour-golf-practice-session
@@ -46,7 +46,7 @@ featured:
 <li><div class="n">01</div><h3>Sign Up</h3><p>Pick monthly or annual and complete the player survey about your game and goals.</p></li>
 <li><div class="n">02</div><h3>Get Your Plans</h3><p>Structured weekly practice and golf fitness plans in the Under Par app.</p></li>
 <li><div class="n">03</div><h3>Practice and Train</h3><p>Follow the sessions with video drills. Log your results and track personal bests.</p></li>
-<li><div class="n">04</div><h3>Track Progress</h3><p>Beat your scores week to week. Want a coach reviewing it all? Join the Full Access waitlist.</p></li>
+<li><div class="n">04</div><h3>Track Progress</h3><p>Beat your scores week to week. Want a coach reviewing it all? Join the Unlimited Coaching waitlist.</p></li>
 </ol>
 </div>
 </section>
@@ -54,15 +54,15 @@ featured:
 <section class="band band-light">
 <div class="wrap">
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px">
-<div><p class="kicker">App Plans + Full Access Coaching</p><h2 style="margin:0">Your complete game</h2></div>
+<div><p class="kicker">App Plans + Unlimited Coaching</p><h2 style="margin:0">Your complete game</h2></div>
 <a class="btn btn-dark" href="{{JOIN}}">Compare Plans</a>
 </div>
 <div class="cards">
 <a class="card" href="/pages/practice-plan"><h3>Practice Plan</h3><p>Structured weekly practice, built around your schedule and goals.</p></a>
 <a class="card" href="/pages/workout"><h3>Golf Workouts</h3><p>Golf-specific fitness for speed, rotation and durability.</p></a>
-<a class="card" href="/pages/swing-coaching"><h3>Swing Coaching</h3><p>Video feedback from your own coach. <span class="full-tag">Full Access</span></p></a>
-<a class="card" href="/pages/playing-strategies"><h3>Playing Strategy</h3><p>Round reviews and game plans. <span class="full-tag">Full Access</span></p></a>
-<a class="card" href="/pages/mindset-coaching"><h3>Mindset</h3><p>Routines that hold up under pressure. <span class="full-tag">Full Access</span></p></a>
+<a class="card" href="/pages/swing-coaching"><h3>Swing Coaching</h3><p>Video feedback from your own coach. <span class="full-tag">Unlimited Coaching</span></p></a>
+<a class="card" href="/pages/playing-strategies"><h3>Playing Strategy</h3><p>Round reviews and game plans. <span class="full-tag">Unlimited Coaching</span></p></a>
+<a class="card" href="/pages/mindset-coaching"><h3>Mindset</h3><p>Routines that hold up under pressure. <span class="full-tag">Unlimited Coaching</span></p></a>
 </div>
 </div>
 </section>
@@ -125,7 +125,7 @@ featured:
 <a class="btn" href="{{JOIN}}">Get Started</a>
 </div>
 <div class="plan is-full">
-<div class="plan-head"><span class="full-tag">Currently Full</span><h3>Full Access</h3></div>
+<div class="plan-head"><span class="full-tag">Currently Full</span><h3>Unlimited Coaching</h3></div>
 <div class="price">${{FULL_PRICE}}<small> / month</small></div>
 <p class="plan-sub">App plus your own coach</p>
 <ul class="checklist">
@@ -144,7 +144,7 @@ featured:
 <div class="wrap media-split">
 <div>
 <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-<p class="kicker">Full Access Players</p>
+<p class="kicker">Unlimited Coaching Players</p>
 <blockquote class="big-quote" style="margin-left:0">“I shot a career-low 77 within three weeks of starting.”</blockquote>
 <div style="font-weight:600">Curtis D. <span style="color:var(--muted);font-weight:400">· 6 handicap</span></div>
 <div class="quotes" style="grid-template-columns:1fr 1fr;margin-top:32px">

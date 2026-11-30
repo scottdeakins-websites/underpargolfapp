@@ -1,17 +1,17 @@
 ---
 path: "/pages/swing-coaching"
 crumb: "Swing Coaching"
-title: "Online Golf Swing Coaching (Full Access) | Under Par Performance Golf"
-description: "Swing coaching is part of Under Par Full Access ($199/month): unlimited video reviews from your own coach after practice and rounds. Currently full; join the waitlist."
+title: "Online Golf Swing Coaching (Unlimited Coaching) | Under Par Performance Golf"
+description: "Swing coaching is part of Under Par Unlimited Coaching ($199/month): unlimited video reviews from your own coach after practice and rounds. Currently full; join the waitlist."
 raw: true
 ---
 <section class="hero">
 <div class="wrap hero-grid">
 <div>
-<span class="pill-tag">Swing Coaching · Full Access</span>
+<span class="pill-tag">Swing Coaching · Unlimited Coaching</span>
 <h1>We coach your swing, <em>not a textbook swing</em></h1>
 <p class="lede">Your coach evaluates your swing to find what gives you consistent play, even if that means keeping an unconventional move. Upload video from the range or the course and get feedback without waiting days for a lesson.</p>
-<div class="hero-actions"><a class="btn" href="{{WAITLIST}}">Join the Full Access Waitlist</a></div>
+<div class="hero-actions"><a class="btn" href="{{WAITLIST}}">Join the Unlimited Coaching Waitlist</a></div>
 </div>
 <img src="/assets/img/Coaching_Image-2.webp" alt="Golfer reviewing swing coaching video in the Under Par app" style="border-radius:20px">
 </div>

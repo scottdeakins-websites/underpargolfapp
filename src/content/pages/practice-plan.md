@@ -24,7 +24,7 @@ raw: true
 <div class="grid-3">
 <div class="tile"><div class="tile-img"><img src="/assets/img/Practice_Plan_Mock_Up.webp" alt="Weekly practice plan on mobile" loading="lazy"></div><div class="tile-body"><h3>Performance Practice Plan</h3><p>One day a week or seven, there's a plan that works for your schedule.</p></div></div>
 <div class="tile"><div class="tile-img"><img src="/assets/img/Practice_Session_Mock_Up.webp" alt="Sample golf practice session" loading="lazy"></div><div class="tile-body"><h3>Make Practice Fun Again</h3><p>Stop machine-gunning balls. Fun drills reinforce fundamentals, and challenges keep you competitive with yourself and friends.</p></div></div>
-<div class="tile"><div class="tile-img"><img src="/assets/img/Practice_Results_Mock_Up.webp" alt="Logging practice results" loading="lazy"></div><div class="tile-body"><h3>Practice Session Results</h3><p>Record drill and challenge results and comments to track your progress. With Full Access, your coach reviews them.</p></div></div>
+<div class="tile"><div class="tile-img"><img src="/assets/img/Practice_Results_Mock_Up.webp" alt="Logging practice results" loading="lazy"></div><div class="tile-body"><h3>Practice Session Results</h3><p>Record drill and challenge results and comments to track your progress. With Unlimited Coaching, your coach reviews them.</p></div></div>
 <div class="tile"><div class="tile-img"><img src="/assets/img/Pro_Practice_Session_Mock_Up.webp" alt="Pro practice sessions" loading="lazy"></div><div class="tile-body"><h3>Learn Tips From Pros</h3><p>On-demand sessions built on the tools the pros use to shoot outrageously low scores.</p></div></div>
 <div class="tile"><div class="tile-img"><img src="/assets/img/Video_Practice_Session_Mock_Up.webp" alt="Video drills" loading="lazy"></div><div class="tile-body"><h3>Video Drills</h3><p>Videos explain every drill and challenge so you know the goal of each session.</p></div></div>
 <div class="tile"><div class="tile-img"><img src="/assets/img/At_Home_Practice_Session_Mock_Up.webp" alt="Home practice sessions" loading="lazy"></div><div class="tile-body"><h3>Home and Indoor Practice</h3><p>Stuck inside? Keep grinding with at-home and indoor on-demand sessions.</p></div></div>
@@ -64,6 +64,6 @@ raw: true
 <section class="band">
 <div class="wrap" style="max-width:860px">
 {{FULL_ACCESS}}
-<p>Want a coach to build the plan from your stats? With <a href="{{WAITLIST}}">Full Access</a>, your coach evaluates your strengths and weaknesses from your playing stats and adjusts your plan as your scores change.</p>
+<p>Want a coach to build the plan from your stats? With <a href="{{WAITLIST}}">Unlimited Coaching</a>, your coach evaluates your strengths and weaknesses from your playing stats and adjusts your plan as your scores change.</p>
 </div>
 </section>

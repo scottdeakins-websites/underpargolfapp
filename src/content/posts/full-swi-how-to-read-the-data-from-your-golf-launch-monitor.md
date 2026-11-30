@@ -51,4 +51,4 @@ After enough shots, most monitors draw a **dispersion pattern** for each club: t
 
 Range balls often fly differently from your gamer ball. Adjust your numbers, or test with your own ball when you can.
 
-Want a coach to turn the data into a plan? That's part of Under Par [Full Access](/pages/wait-list).
+Want a coach to turn the data into a plan? That's part of Under Par [Unlimited Coaching](/pages/wait-list).

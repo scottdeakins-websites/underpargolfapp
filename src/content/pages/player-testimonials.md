@@ -71,6 +71,6 @@ raw: true
 <figure class="quote"><p>The Left Rough reviewed the app and called it a great place to start if you want to take your game to a new level.</p><footer><a href="https://theleftrough.com/under-par-performance-golf-review/">Read the review</a></footer></figure>
 <figure class="quote"><p>Coach Scott joined Michael Leonard on Wicked Smart Golf to talk practice strategy, course management and the mistakes that cost golfers strokes.</p><footer><a href="https://www.wickedsmartgolf.com/blog/episode-28">Listen to episode 28</a></footer></figure>
 </div>
-<p class="fine" style="margin-top:28px">Testimonials are from Under Par players, most of whom worked with an Under Par coach. Personal coaching is now our Full Access plan (${{FULL_PRICE}}/month, <a href="{{WAITLIST}}">waitlist</a>).</p>
+<p class="fine" style="margin-top:28px">Testimonials are from Under Par players, most of whom worked with an Under Par coach. Personal coaching is now our Unlimited Coaching plan (${{FULL_PRICE}}/month, <a href="{{WAITLIST}}">waitlist</a>).</p>
 </div>
 </section>

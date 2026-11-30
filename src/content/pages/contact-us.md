@@ -18,4 +18,4 @@ Questions about coaching, your plan or the app? We read everything.
 **Social:** [X / Twitter @UnderParCoach](https://twitter.com/UnderParCoach) · [Facebook](https://www.facebook.com/Under-Par-Performance-Golf-102095152341941)
 </div>
 
-Full Access member? Message your coach directly from the inbox in the Under Par app.
+Unlimited Coaching member? Message your coach directly from the inbox in the Under Par app.

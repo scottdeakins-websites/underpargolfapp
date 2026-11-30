@@ -25,8 +25,8 @@ no_cta: true
 <div class="wrap" style="max-width:820px">
 <div class="guarantee" style="text-align:center">
 <p class="kicker">Looking for a Personal Coach?</p>
-<h2>Full Access coaching is currently full</h2>
-<p style="color:var(--text-2)">Full Access (${{FULL_PRICE}}/month) adds your own Under Par coach and plans built and adjusted by your coach. Join the waitlist and we'll reach out when a spot opens.</p>
+<h2>Unlimited Coaching is currently full</h2>
+<p style="color:var(--text-2)">Unlimited Coaching (${{FULL_PRICE}}/month) adds your own Under Par coach and plans built and adjusted by your coach. Join the waitlist and we'll reach out when a spot opens.</p>
 <a class="btn" href="{{WAITLIST}}">Join the Waitlist</a>
 </div>
 </div>

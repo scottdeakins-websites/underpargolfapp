@@ -2,14 +2,14 @@
 path: "/pages/coaches"
 crumb: "Coaches"
 title: "Meet the Coaches | Under Par Performance Golf"
-description: "Meet the Under Par coaches, Scott Deakins, John Guillaume and Michael Leonard, who work one-on-one with Full Access players."
+description: "Meet the Under Par coaches, Scott Deakins, John Guillaume and Michael Leonard, who work one-on-one with Unlimited Coaching players."
 raw: true
 ---
 <section class="hero" style="padding-bottom:24px">
 <div class="wrap">
 <span class="pill-tag">Coaches</span>
 <h1>The people behind <em>your plan</em></h1>
-<p class="lede">Our coaches write the practice and fitness programming in the Under Par app, and work one-on-one with Full Access players: unlimited reviews of your swings, rounds and practice. Full Access is currently full; <a href="{{WAITLIST}}">join the waitlist</a>.</p>
+<p class="lede">Our coaches write the practice and fitness programming in the Under Par app, and work one-on-one with Unlimited Coaching players: unlimited reviews of your swings, rounds and practice. Unlimited Coaching is currently full; <a href="{{WAITLIST}}">join the waitlist</a>.</p>
 </div>
 </section>
 <section style="padding-bottom:64px">

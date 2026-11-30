@@ -2,7 +2,7 @@
 path: "/pages/resources"
 crumb: "Training"
 title: "Golf Training: Practice Plans, Golf Workouts & Coaching | Under Par"
-description: "Under Par training: structured golf practice plans and golf workouts in the app from $39/month, plus swing, strategy and mindset coaching with Full Access ($199/month, waitlist)."
+description: "Under Par training: structured golf practice plans and golf workouts in the app from $39/month, plus swing, strategy and mindset coaching with Unlimited Coaching ($199/month, waitlist)."
 raw: true
 ---
 <section class="photo-band" style="min-height:560px">
@@ -10,7 +10,7 @@ raw: true
 <div class="wrap">
 <span class="pill-tag">Training</span>
 <h1>Every part of your <em>game</em></h1>
-<p class="lede">Stop wishing. Start grinding. Practice and fitness plans in the app from ${{PRICE}}/month, and Full Access coaching for players who want a coach in their corner.</p>
+<p class="lede">Stop wishing. Start grinding. Practice and fitness plans in the app from ${{PRICE}}/month, and Unlimited Coaching for players who want a coach in their corner.</p>
 <div class="hero-actions"><a class="btn" href="{{JOIN}}">Get Started</a><a class="btn btn-ghost" href="/pages/sample-practice-plan">See a Sample Plan</a></div>
 </div>
 </section>
@@ -45,7 +45,7 @@ raw: true
 
 <div class="media-split">
 <div>
-<p class="kicker">Swing Coaching · <span style="color:var(--text)">Full Access</span></p>
+<p class="kicker">Swing Coaching · <span style="color:var(--text)">Unlimited Coaching</span></p>
 <h2>A swing coach in your pocket</h2>
 <p class="lede">On the range or stuck in a greenside bunker: upload video and get feedback from your coach without waiting days for a lesson.</p>
 <a class="btn btn-ghost" href="/pages/swing-coaching">Swing Coaching Details</a>
@@ -55,7 +55,7 @@ raw: true
 
 <div class="media-split flip">
 <div>
-<p class="kicker">Playing Strategy · <span style="color:var(--text)">Full Access</span></p>
+<p class="kicker">Playing Strategy · <span style="color:var(--text)">Unlimited Coaching</span></p>
 <h2>Manage your game like a pro</h2>
 <p class="lede">Course management strategies the pros use, and round reviews with your coach to find where to shave strokes. You'll wish you'd done some of these sooner.</p>
 <a class="btn btn-ghost" href="/pages/playing-strategies">Playing Strategy Details</a>
@@ -65,7 +65,7 @@ raw: true
 
 <div class="media-split">
 <div>
-<p class="kicker">Mindset · <span style="color:var(--text)">Full Access</span></p>
+<p class="kicker">Mindset · <span style="color:var(--text)">Unlimited Coaching</span></p>
 <h2>Put swagger in your game</h2>
 <p class="lede">Missing putts you know you should make? Nightmares about the hazard down the left? Build pre- and post-shot routines and a confident mindset for the first tee and the last putt.</p>
 <a class="btn btn-ghost" href="/pages/mindset-coaching">Mindset Coaching Details</a>
@@ -79,10 +79,10 @@ raw: true
 <section class="band band-surface">
 <div class="wrap" style="text-align:center">
 <p class="kicker">What's Included</p>
-<h2>App Plan vs. Full Access</h2>
+<h2>App Plan vs. Unlimited Coaching</h2>
 <div class="prose" style="margin:32px auto 0;text-align:left">
 <table>
-<thead><tr><th></th><th>App Plan · ${{PRICE}}/mo</th><th>Full Access · ${{FULL_PRICE}}/mo</th></tr></thead>
+<thead><tr><th></th><th>App Plan · ${{PRICE}}/mo</th><th>Unlimited Coaching · ${{FULL_PRICE}}/mo</th></tr></thead>
 <tbody>
 <tr><td>Weekly practice plans</td><td>✓</td><td>✓ built by your coach</td></tr>
 <tr><td>Golf workout plan</td><td>✓</td><td>✓</td></tr>

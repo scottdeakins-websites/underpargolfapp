@@ -322,3 +322,36 @@ details p{margin:10px 0 0;color:var(--text-2)}
 @media (max-width:420px){.vs-3 .plan-sub{white-space:normal}}
 .vs-3>div{padding:30px 28px}
 .vs-3 .checklist li{font-size:15.5px}
+/* Plans page: two App cards, Unlimited Coaching box underneath */
+.vs-2>div{flex:1 1 320px;max-width:440px}
+.plan-wide{max-width:904px;margin:24px auto 0;border:1px solid var(--line);border-radius:24px;padding:34px 36px;background:var(--surface);display:grid;grid-template-columns:1fr auto;gap:8px 40px;align-items:end}
+.plan-wide-head .full-tag{margin-bottom:12px}
+.plan-wide-head h3{margin:0;white-space:nowrap}
+.plan-wide-head .plan-sub{margin:0;font-size:15px;color:var(--muted)}
+.plan-wide .checklist{grid-column:1/-1;margin:18px 0 0;display:grid;grid-template-columns:repeat(3,1fr);column-gap:28px;border-top:1px solid var(--line);padding-top:6px}
+.plan-wide .checklist li{white-space:nowrap;padding:11px 0 11px 30px;font-size:15.5px;line-height:1.35}
+.plan-wide .checklist li:before{top:16px}
+.plan-wide-cta{display:flex;flex-direction:column;align-items:flex-end;gap:12px;text-align:right}
+.plan-wide-cta p{margin:0;color:var(--muted);font-size:14px;line-height:1.45}
+.plan-wide-cta .btn{white-space:nowrap}
+@media (max-width:860px){.plan-wide .checklist{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.plan-wide{grid-template-columns:1fr;padding:28px}.plan-wide .checklist{grid-template-columns:1fr}.plan-wide-cta{order:3;align-items:stretch;text-align:center;margin-top:18px}.plan-wide-cta .btn{display:block;text-align:center}}
+/* FAQ */
+.faq{max-width:820px;margin:96px auto 0}
+.faq h2{margin-bottom:24px}
+.faq details{border:1px solid var(--line);border-radius:16px;padding:0;margin:0 0 12px;background:var(--surface);transition:border-color .2s}
+.faq details[open]{border-color:var(--lime)}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 24px;font-size:18px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--line-2);display:grid;place-items:center;font:500 20px/1 var(--sans);color:var(--lime);transition:transform .2s}
+.faq details[open] summary:after{transform:rotate(45deg);border-color:var(--lime)}
+.faq details p{margin:0;padding:0 24px 22px;color:var(--text-2);line-height:1.6}
+/* Footer brand block */
+.foot-tag{font:800 30px/1 var(--display);text-transform:uppercase;color:var(--text);margin:4px 0 12px;max-width:none}
+.foot-tag em{font-style:normal;color:var(--lime)}
+.foot-brand .foot-blurb{color:var(--text-2);max-width:340px;margin:0 0 22px}
+.foot-contact{display:grid;gap:2px;max-width:340px;border:1px solid var(--line);border-left:3px solid var(--lime);border-radius:14px;padding:6px 16px;margin-bottom:22px;background:var(--surface)}
+.foot-brand .foot-contact a{display:flex;align-items:center;gap:12px;padding:10px 0;color:var(--text-2);text-decoration:none;font-size:15px;line-height:1.35}
+.foot-brand .foot-contact a+a{border-top:1px solid var(--line)}
+.foot-brand .foot-contact a:hover{color:var(--lime)}
+.foot-contact svg{flex:none;width:18px;height:18px;color:var(--lime)}

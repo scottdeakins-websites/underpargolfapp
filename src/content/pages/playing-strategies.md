@@ -1,14 +1,14 @@
 ---
 path: "/pages/playing-strategies"
 crumb: "Playing Strategy"
-title: "Golf Course Management & Strategy Coaching (Full Access) | Under Par"
-description: "Course management coaching with Under Par Full Access: round reviews, yardage books, tee-box strategy and game plans for big events. Currently full; join the waitlist."
+title: "Golf Course Management & Strategy Coaching (Unlimited Coaching) | Under Par"
+description: "Course management coaching with Under Par Unlimited Coaching: round reviews, yardage books, tee-box strategy and game plans for big events. Currently full; join the waitlist."
 raw: true
 ---
 <section class="photo-band" style="min-height:560px">
 <img src="/assets/img/Under_Par_-_Strategy_Hero.webp" alt="Two golfers walking a links course">
 <div class="wrap">
-<span class="pill-tag">Playing Strategy · Full Access</span>
+<span class="pill-tag">Playing Strategy · Unlimited Coaching</span>
 <h1>Manage your game <em>like a pro</em></h1>
 <p class="lede">You can lower your scores just by improving your course management. No swing change required.</p>
 </div>

@@ -2,7 +2,7 @@
 path: /pages/app-guide
 crumb: "The App"
 title: "Under Par Coaching App Guide | Under Par Performance Golf"
-description: "How the Under Par golf coaching app works. Today tab, practice and workout logging, round stats, on-demand sessions, plus coach messaging with Full Access."
+description: "How the Under Par golf coaching app works. Today tab, practice and workout logging, round stats, on-demand sessions, plus coach messaging with Unlimited Coaching."
 ---
 <p class="kicker">The app</p>
 
@@ -14,16 +14,16 @@ description: "How the Under Par golf coaching app works. Today tab, practice and
 <div class="img-card"><img src="/assets/img/Course_Stats_Mock_Up.webp" alt="Round stats in the Under Par app" loading="lazy"></div>
 </div>
 
-Your practice plan, workouts, drills and results all live in one place. Coach features (inbox and feedback) are part of [Full Access](/pages/wait-list).
+Your practice plan, workouts, drills and results all live in one place. Coach features (inbox and feedback) are part of [Unlimited Coaching](/pages/wait-list).
 
 ## The tabs
 
 | Tab | What's there |
 |---|---|
-| **Today** | Your daily mindset, today's practice and workout, and tasks from your coach (Full Access) |
+| **Today** | Your daily mindset, today's practice and workout, and tasks from your coach (Unlimited Coaching) |
 | **Coaching** | Your full practice and fitness plans, plus articles on mindset, strategy, full swing, short game and putting |
-| **On-Demand** | Extra sessions, and **Play a Round** to log round details (sent to your coach with Full Access) |
-| **Inbox** | Direct messages with your coach (Full Access) |
+| **On-Demand** | Extra sessions, and **Play a Round** to log round details (sent to your coach with Unlimited Coaching) |
+| **Inbox** | Direct messages with your coach (Unlimited Coaching) |
 | **You** | Your goals and personal details |
 
 ## Your daily loop
@@ -31,4 +31,4 @@ Your practice plan, workouts, drills and results all live in one place. Coach fe
 1. **Practice.** Mark sessions complete, log scores and comments, or reschedule from the training page.
 2. **Work out.** Complete the day's fitness work, log results and track personal bests.
 3. **Play.** Record fairways, greens in regulation, putts and up-and-downs, or send a screenshot from your stat-tracking app.
-4. **Get feedback (Full Access).** When your coach replies, a notification appears in the top right.
+4. **Get feedback (Unlimited Coaching).** When your coach replies, a notification appears in the top right.
