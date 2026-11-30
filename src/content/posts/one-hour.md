@@ -46,7 +46,7 @@ Every block has a rep count and a score. Write the scores down. Next week, you'r
 
 ## Range: 10 minutes
 
-**6. Irons (5 min).** Five 8-irons and five 5-irons at a flag. Full routine on every shot.
+**6. Irons (5 min).** Five 8-irons and five 5-irons at a flag. Full routine on every shot, and lay a club down to check your [ball position for irons](/blogs/full-swing-guide-from-scratch-golf/the-fundamentals-of-ball-position) before each set.
 
 **7. Driver (5 min).** Pick a small target, like a flag or a distant tree, and hit 10 drivers. Estimate how far each one misses, in yards, and take the average. Want to tighten that number? Try the [fairway finder](/blogs/full-swing-guide-from-scratch-golf/3-steps-to-building-a-fairway-finder-off-the-tee).
 
@@ -54,4 +54,4 @@ Every block has a rep count and a score. Write the scores down. Next week, you'r
 
 Most of the shots in your round happen inside 110 yards, so that's where most of your practice should go. The range blocks are short on purpose: ten focused swings with a target and a routine teach you more than fifty without one.
 
-Want a whole week like this? Get the [free 4-day sample practice plan](/pages/sample-practice-plan).
+Want a whole week like this? Get the free [golf practice plan](/pages/sample-practice-plan): a weekly template plus PDF.

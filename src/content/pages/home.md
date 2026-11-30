@@ -1,8 +1,8 @@
 ---
 path: "/"
 crumb: "Home"
-title: "Golf Practice & Fitness Plans App from $39/Month | Under Par Performance Golf"
-description: "Structured golf practice plans and golf fitness plans in the Under Par app, from $39 a month. Unlimited Coaching personal coaching ($199/month) is currently full; join the waitlist."
+title: "Under Par Golf: Golf Practice Plans & Training App from $39/mo"
+description: "Under Par Golf: structured golf practice plans and golf fitness plans in the Under Par app, from $39 a month with the Go Low Guarantee. Unlimited Coaching ($199/month) is currently full; join the waitlist."
 raw: true
 featured:
   - /blogs/the-blog/best-1-hour-golf-practice-session
@@ -16,7 +16,7 @@ featured:
 <div class="wrap hero-grid">
 <div>
 <span class="pill-tag">Practice + Fitness Plans · From ${{PRICE}}/Month</span>
-<h1>Golf Coaching,<br><em>Modernized.</em></h1>
+<h1>Golf Coaching, <br><em>Modernized.</em></h1>
 <p class="lede">Structured practice plans and a golf-specific fitness plan in the Under Par app, with video drills and results tracking. All for ${{PRICE}} a month.</p>
 <div class="hero-actions">
 <a class="btn" href="{{JOIN}}">Get Started</a>

@@ -46,7 +46,7 @@ Print this page (your browser's Print → Save as PDF) and fill it in.
 ## How to find your numbers
 
 1. **Use a launch monitor or simulator if you can.** You'll get carry and total for every shot.
-2. **Hit 5–7 full shots with each club.**
+2. **Hit 5–7 full shots with each club.** Check your [ball position](/blogs/full-swing-guide-from-scratch-golf/the-fundamentals-of-ball-position) first: a ball creeping forward or back changes launch and carry, and your numbers will drift.
 3. **Throw out the clear mishits:** chunks, thins, shanks.
 4. **Average the rest.** That's your stock yardage. Your longest remaining shot is your max.
 5. **Repeat with punch shots** and record the average.

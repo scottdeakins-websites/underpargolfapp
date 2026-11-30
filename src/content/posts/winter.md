@@ -48,3 +48,5 @@ Winter is when you build the strength and mobility that turn into speed in April
 ## When spring comes
 
 Take the swing change to the course in casual rounds first, and switch to a scoring plan like the [break 80](/blogs/the-blog/break-80-practice-plan) or [break 90](/blogs/the-blog/break-90-practice-plan) program. The Under Par app has practice and fitness plans you can follow all winter, from $39/month.
+
+Back outside and need a weekly structure? Start with the free [golf practice plan](/pages/sample-practice-plan).

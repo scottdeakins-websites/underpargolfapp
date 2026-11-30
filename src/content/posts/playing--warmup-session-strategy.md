@@ -49,3 +49,5 @@ Work up through the bag, with a new target for every full shot.
 - **Use your full routine** on the last 10 balls.
 
 Playing a tournament? Arrive about 75 minutes early. More in [10 tournament golf tips](/blogs/playing-strategies-for-golfers/10-tournament-golf-tips-to-play-your-best-golf-under-pressure).
+
+A warm-up isn't practice. For that, follow a weekly [golf practice plan](/pages/sample-practice-plan).

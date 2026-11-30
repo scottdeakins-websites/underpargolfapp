@@ -48,3 +48,5 @@ More drills in the full [putting practice routine](/blogs/scratch-golfs-guide-to
 - **Keep every score.** Beat it next time.
 
 Want more time per session? Try the [1-hour practice session](/blogs/the-blog/best-1-hour-golf-practice-session), or read [how to build your own practice plan](/blogs/the-blog/golf-practice-plan).
+
+Want a full week mapped out? Start with our free [golf practice plan](/pages/sample-practice-plan).

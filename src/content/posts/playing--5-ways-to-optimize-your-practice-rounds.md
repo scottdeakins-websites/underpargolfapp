@@ -39,3 +39,5 @@ Uphill, downhill, sidehill, long and short. Don't just putt to the flag: mark li
 ## Wrap-up
 
 Walk off with a plan for every hole, then stick to it in the event so emotions don't make your decisions. Can't play the course first? Preview it with satellite maps and a GPS app. More in [10 tournament golf tips](/blogs/playing-strategies-for-golfers/10-tournament-golf-tips-to-play-your-best-golf-under-pressure).
+
+Between events, follow a weekly [golf practice plan](/pages/sample-practice-plan) so your practice rounds have a purpose.

@@ -44,3 +44,5 @@ You need to get up and down on the last three holes to shoot your career low. Yo
 **8 strokes** ties your career low. **7** beats it. Write down the score.
 
 Want more pressure in your practice? See [5 keys to scoring](/blogs/playing-strategies-for-golfers/5-keys-to-scoring) and the [save-par session](/blogs/short-game-improvement-guide/short-game-practice-session-to-help-you-save-par).
+
+Want sessions like this across a full week? Follow the free [golf practice plan](/pages/sample-practice-plan).

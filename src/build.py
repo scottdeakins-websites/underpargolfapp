@@ -166,6 +166,7 @@ def head(title, desc, path, schema, og_type="website", image=None):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/analytics.js"></script>
 <script type="application/ld+json">{json.dumps(schema)}</script>
 </head>
 <body>
@@ -212,6 +213,15 @@ SOCIAL = [("Facebook", "https://www.facebook.com/Under-Par-Performance-Golf-1020
            '<path d="M4.98 3.5a2.5 2.5 0 11-.01 5 2.5 2.5 0 01.01-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/>')]
 
 
+def author_box(key):
+    a = AUTHORS.get(key)
+    if not a:
+        return ""
+    return (f'<aside class="author-box"><img src="{a["image"]}" alt="{esc(a["name"])}" width="72" height="72" loading="lazy">'
+            f'<div><p class="kicker">Written by</p><h2><a href="{a["url"]}">{esc(a["name"])}</a></h2>'
+            f'<p class="author-role">{esc(a["role"])}</p><p>{esc(a["bio"])}</p></div></aside>')
+
+
 def footer():
     cats = "".join(f'<a href="/blogs/{k}">{v[0]}</a>' for k, v in CATEGORIES.items())
     return f"""</main>
@@ -236,13 +246,25 @@ def footer():
 """
 
 
-ORG = {"@type": "Organization", "@id": SITE + "/#org", "name": "Under Par Performance Golf", "url": SITE + "/",
+ORG = {"@type": "Organization", "@id": SITE + "/#org", "name": "Under Par Golf", "url": SITE + "/",
+       "alternateName": ["Under Par Performance Golf", "UnderPar", "Under Par Golf App"],
+       "logo": {"@type": "ImageObject", "url": SITE + "/assets/img/Under_Par_Golf_-_Full_Logo.webp"},
        "email": "team@underpargolfapp.com",
        "address": {"@type": "PostalAddress", "streetAddress": "121 N. Wayne Avenue, Suite 201",
                    "addressLocality": "Wayne", "addressRegion": "PA", "postalCode": "19087",
                    "addressCountry": "US"},
        "sameAs": ["https://twitter.com/UnderParCoach",
-                  "https://www.facebook.com/Under-Par-Performance-Golf-102095152341941"]}
+                  "https://www.facebook.com/Under-Par-Performance-Golf-102095152341941",
+                  "https://www.linkedin.com/company/78333110/"]}
+AUTHORS = {
+    "scott": {"name": "Scott Deakins", "role": "Founder and Coach, Under Par Golf", "url": "/pages/coaches",
+              "image": "/assets/img/Screen_Shot_2022-05-07_at_11.07.53_AM.webp",
+              "bio": "Coach Scott started Under Par to combine his passions for software and golf. He takes a holistic "
+                     "approach, starting with a player's goals and working backward, and helps golfers with every part of "
+                     "their game, from swing mechanics to pre-shot routine to practice regimen."},
+}
+WEBSITE = {"@type": "WebSite", "@id": SITE + "/#website", "name": "Under Par Golf", "url": SITE + "/",
+           "alternateName": ["Under Par Performance Golf", "UnderPar"], "publisher": {"@id": SITE + "/#org"}}
 SERVICE = {"@type": "Service", "name": "Under Par golf practice and fitness plans", "serviceType": "Online golf practice and fitness plans",
            "provider": {"@id": SITE + "/#org"}, "areaServed": "Worldwide",
            "offers": [
@@ -360,7 +382,7 @@ def build():
     # Pages
     for p in pages:
         trail = [("Home", "/")] + ([(p["crumb"], p["path"])] if p["path"] != "/" else [])
-        schema = {"@context": "https://schema.org", "@graph": [ORG, SERVICE, crumbs(trail)] + p.get("schema", [])}
+        schema = {"@context": "https://schema.org", "@graph": ([WEBSITE] if p["path"] == "/" else []) + [ORG, SERVICE, crumbs(trail)] + p.get("schema", [])}
         body = render(p["html"])
         if p.get("featured"):
             picks = [x for f in p["featured"] for x in posts if x["path"] == f]
@@ -400,7 +422,10 @@ def build():
         trail = [("Home", "/"), ("Blog", "/pages/blog"), (name, f"/blogs/{p['category']}"), (p["title"], p["path"])]
         art = {"@type": "BlogPosting", "headline": p["title"], **({"image": SITE + p["image"]} if p.get("image") else {}), "description": p["description"],
                "datePublished": str(p["date"]), "dateModified": str(p["updated"]),
-               "author": {"@type": "Organization", "name": "Under Par Coaching Team", "url": SITE + "/pages/coaches"},
+               "author": ({"@type": "Person", "name": AUTHORS[p["author"]]["name"], "jobTitle": AUTHORS[p["author"]]["role"],
+                           "url": SITE + AUTHORS[p["author"]]["url"], "worksFor": {"@id": SITE + "/#org"}}
+                          if p.get("author") in AUTHORS else
+                          {"@type": "Organization", "name": "Under Par Coaching Team", "url": SITE + "/pages/coaches"}),
                "publisher": {"@id": SITE + "/#org"}, "mainEntityOfPage": SITE + p["path"]}
         graph = [ORG, art, crumbs(trail)]
         if p.get("faq"):
@@ -419,8 +444,9 @@ def build():
 <p class="crumbs"><a href="/pages/blog">Blog</a> / <a href="/blogs/{p['category']}">{name}</a></p>
 <h1>{esc(p['title'])}</h1>
 {f'<img class="post-hero" src="{esc(p["image"])}" alt="{esc(p.get("image_alt", p["title"]))}">' if p.get("image") else ""}
-<p class="post-meta">Under Par Coaching Team · Updated <time datetime="{p['updated']}">{updated}</time> · {max(2, round(p['words'] / 230))} min read</p>
+<p class="post-meta">{f'By <a href="{AUTHORS[p["author"]]["url"]}">{AUTHORS[p["author"]]["name"]}</a>' if p.get("author") in AUTHORS else "Under Par Coaching Team"} · Updated <time datetime="{p['updated']}">{updated}</time> · {max(2, round(p['words'] / 230))} min read</p>
 <div class="prose">{render(p['html'])}{faq_html}</div>
+{author_box(p.get("author"))}
 <aside class="coach-note"><h2>Want sessions like this every week?</h2>
 <p>The Under Par app gives you structured practice and golf fitness plans with video drills and results tracking, from ${PRICE} a month. Personal coaching is our Unlimited Coaching plan (${FULL_PRICE}/month), currently full with a waitlist.</p>
 <a class="btn" href="{JOIN}">See Plans</a></aside>
@@ -440,9 +466,25 @@ def build():
     migrated = {p["path"] for p in posts}
     lines = ["# Old Shopify URLs", "/pages/reviews  /pages/player-testimonials  301",
              "/pages/training  /pages/resources  301", "/blogs  /pages/blog  301", "/blog  /pages/blog  301",
-             f"/account  {JOIN}  302", f"/cart  {JOIN}  302", f"/collections/*  {JOIN}  302", f"/products/*  {JOIN}  302",
+             f"/account  {JOIN}  301", f"/account/login  /pages/app-guide  301", f"/account/*  {JOIN}  301", f"/cart  {JOIN}  301", f"/collections/*  {JOIN}  302", f"/products/*  {JOIN}  302",
              "", "# Old Shopify sitemap files", "/sitemap_pages_1.xml  /sitemap.xml  301", "/sitemap_blogs_1.xml  /sitemap.xml  301",
              "/sitemap_products_1.xml  /sitemap.xml  301", "/sitemap_collections_1.xml  /sitemap.xml  301",
+             "", "# Staging hosts: send everything to the main domain",
+             "https://underpargolf.netlify.app/*  https://underpargolfapp.com/:splat  301!",
+             "https://offer.underpargolfapp.com/*  https://underpargolfapp.com/:splat  301!",
+             "", "# Old Shopify pages that had search demand (traffic plan, Nov 30)",
+             "/pages/golf-practice-plan-landing  /pages/practice-plan  301",
+             "/pages/golf-academy  /pages/join-today  301",
+             "/pages/join  /pages/join-today  301",
+             "/pages/join-the-under-par-team  /pages/join-today  301",
+             "/pages/join-the-under-par-team-annually  /pages/join-today  301",
+             "/pages/welcome-to-the-team  /pages/app-guide  301",
+             "/pages/successful-sign-up  /pages/app-guide  301",
+             "/pages/secret-to-better-golf  /pages/download  301",
+             "/pages/pro-putting-hack  /pages/download  301",
+             "/pages/golf-workout-program  /pages/workout  302",
+             "/pages/junior-golfer-practice-plan  /blogs/the-blog/high-school-golf-practice-plan  302",
+             "/blogs/:blog/tagged/*  /blogs/:blog  301",
              "", "# Retired form previews", f"/pages/join-preview-monthly  {MONTHLY_URL}  301", f"/pages/join-preview-annual  {ANNUAL_URL}  301",
              "", "# Posts not migrated yet: send to their topic page (302 until migrated)"]
     for old in OLD_POSTS:
@@ -454,6 +496,12 @@ def build():
         if cat in CATEGORIES:
             continue
         lines.append(f"/blogs/{cat}  /pages/blog  302")
+    lines += ["", "# Old Shopify article/file image URLs -> self-hosted copies"]
+    for img in sorted({p.get("image") for p in posts if p.get("image")}):
+        stem = img.rsplit("/", 1)[-1].rsplit(".", 1)[0]
+        for folder in ("articles", "files"):
+            for ext in ("jpg", "jpeg", "png", "webp"):
+                lines.append(f"/cdn/shop/{folder}/{stem}.{ext}  {img}  301")
     (OUT / "_redirects").write_text("\n".join(lines) + "\n")
 
     today = datetime.date.today().isoformat()

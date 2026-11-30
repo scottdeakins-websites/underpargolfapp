@@ -52,3 +52,5 @@ Keep one sheet per player with weekly station scores and match stats: fairways, 
 When the season ends, move the team to the [winter practice plan](/blogs/the-blog/winter-golf-practice-plan) and a strength routine built around the [5 muscle groups golfers need](/blogs/fitness-for-golfers/5-muscle-groups-to-focus-on-to-maximize-your-golf-fitness).
 
 *Players can follow structured practice and fitness plans in the Under Par app between team practices, from $39 a month.*
+
+Coaches: for a ready-made weekly structure, use the free [golf practice plan](/pages/sample-practice-plan).

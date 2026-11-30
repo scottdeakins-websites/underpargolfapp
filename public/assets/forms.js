@@ -58,6 +58,11 @@
       data.plan = form.dataset.plan;
       data.page = location.pathname;
       send(form.dataset.hook, data);
+      if (window.upTrack) {
+        var annual = data.plan === "annual";
+        upTrack("begin_checkout", { currency: "USD", value: annual ? 374 : 39, plan: data.plan,
+          items: [{ item_id: "app-" + data.plan, item_name: "App Plan (" + data.plan + ")", price: annual ? 374 : 39, quantity: 1 }] });
+      }
       try { sessionStorage.setItem("up_first_name", data.first_name || ""); } catch (e) {}
       var btn = form.querySelector(".submit");
       btn.disabled = true;
@@ -80,6 +85,7 @@
       delete data.company;
       data.page = location.pathname;
       send(form.dataset.hook, data);
+      if (window.upTrack) upTrack("generate_lead", { form: "unlimited_coaching_waitlist", page_path: location.pathname });
       form.hidden = true;
       var done = document.getElementById(form.dataset.done);
       if (done) { done.hidden = false; done.querySelector(".who").textContent = data.first_name || "there"; done.scrollIntoView({ behavior: "smooth", block: "center" }); }

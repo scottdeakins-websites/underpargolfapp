@@ -24,6 +24,8 @@ Tour players curve the ball to get around obstacles, use the wind and position i
 | Swing path | Along your body line: out-to-in to the target | Along your body line: in-to-out to the target |
 | Typical flight | A little higher, softer landing | A little lower, more roll |
 
+Start from your normal [ball position for that club](/blogs/full-swing-guide-from-scratch-golf/the-fundamentals-of-ball-position), then make the small forward or back adjustment.
+
 ## How to hit a fade
 
 1. Aim your feet, hips and shoulders left of the target.

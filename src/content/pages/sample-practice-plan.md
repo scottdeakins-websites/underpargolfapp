@@ -1,12 +1,12 @@
 ---
 path: /pages/sample-practice-plan
 crumb: "Sample Practice Plan"
-title: "Free 4-Day Golf Practice Plan (Sample Week) | Under Par"
+title: "Golf Practice Plan: Free Weekly Template + PDF | Under Par Golf"
 description: "A free 4-day golf practice plan from the Under Par coaching team. Full swing, chipping, putting and short game sessions with drills, reps and scoring."
 ---
 <p class="kicker">Free practice plan</p>
 
-# A free 4-day golf practice plan
+# Golf practice plan: a free weekly template
 
 This is the same structure as our app practice plans, built for any skill level. Each day links to a full session with drills, rep counts and a way to score yourself. Do them in order, keep your scores, and repeat the week to see what moved.
 
@@ -16,6 +16,8 @@ This is the same structure as our app practice plans, built for any skill level.
 | 2 | [Landing Zone](/blogs/the-blog/sample-practice-session-landing-zone) | Chipping and pitching to a spot | 40 min |
 | 3 | [Putting Speed Control](/blogs/the-blog/sample-practice-session-putting-speed-control) | Start line, contact and lag putting | 50 min |
 | 4 | [Save-Par Short Game](/blogs/short-game-improvement-guide/short-game-practice-session-to-help-you-save-par) | Up-and-downs and bunker play | 84 min |
+
+<p><a class="btn" href="/assets/downloads/under-par-golf-practice-plan.pdf" download>Download the free PDF</a> <a class="btn btn-ghost" href="/pages/download">See all four sessions</a></p>
 
 <div class="grid-3" markdown="0">
 <img src="/assets/img/Under_Par_Screenshots_of_Practice_Sessions_-_Target_Challenge.webp" alt="Target Challenge practice session" loading="lazy" style="border-radius:16px">

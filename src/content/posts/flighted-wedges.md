@@ -22,7 +22,7 @@ Good players hit this shot most of the time. Here's how.
 
 **2. Narrow your stance.** Bring your feet about an inch closer together than a normal wedge setup.
 
-**3. Move the ball back slightly.** One to two inches back from where you'd normally play it. Don't go so far back that it's off your trail foot. That's where chunks and pushes come from.
+**3. Move the ball back slightly.** One to two inches back from your normal [wedge ball position](/blogs/full-swing-guide-from-scratch-golf/the-fundamentals-of-ball-position). Don't go so far back that it's off your trail foot. That's where chunks and pushes come from.
 
 **4. Shorten the backswing.** Think 80%. Stop the club well short of parallel.
 

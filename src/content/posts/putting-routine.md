@@ -56,3 +56,5 @@ This routine takes about 40 minutes. Bring two tees, a coin and an alignment sti
 | Circle (furthest distance cleared) | | | | |
 
 Want a longer session? Try [putting speed control](/blogs/the-blog/sample-practice-session-putting-speed-control). For the whole week, see [how to build a golf practice plan](/blogs/the-blog/golf-practice-plan).
+
+Want putting slotted into a full week? Use the free [golf practice plan](/pages/sample-practice-plan).
