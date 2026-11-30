@@ -107,7 +107,7 @@ featured:
 <p class="plan-sub">Paid one session at a time</p>
 <ul>
 <li>— One range session at a time</li>
-<li>— Limited contact between lessons</li>
+<li>— Little help between lessons</li>
 <li>— No practice or fitness plan</li>
 </ul>
 </div>
