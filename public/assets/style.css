@@ -509,3 +509,8 @@ html{scroll-behavior:smooth}
   .lp-plan-card{grid-template-columns:1fr !important}
   .lp-plan-card img{width:100%;max-width:220px;height:auto;margin:0 auto}
 }
+.lp-logo{flex:none;display:flex;align-items:center;justify-content:center;height:56px;min-width:56px;padding:4px;border-radius:10px;background:#fff;overflow:hidden}
+.lp-logo img{height:48px;width:auto;display:block}
+.lp-logo-wide{padding:6px 10px}.lp-logo-wide img{height:30px}
+.lp-logo-round{padding:0;border-radius:50%;width:56px}.lp-logo-round img{height:56px;width:56px;object-fit:cover}
+.lp-vcard video{background:#000;aspect-ratio:1/1;width:100%;object-fit:cover;object-position:center 20%}
