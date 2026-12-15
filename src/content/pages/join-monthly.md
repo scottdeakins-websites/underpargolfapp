@@ -2,15 +2,15 @@
 path: "/pages/join-the-under-par-team-standard-monthly"
 crumb: "Join (Monthly)"
 title: "Join the Under Par Team (Monthly) | Under Par Performance Golf"
-description: "Complete the Under Par player survey to start online golf coaching on the Monthly plan. Online golf practice and fitness plans in the Under Par app. Does not include a personal coach."
+description: "Answer the Under Par player survey, then join the App Plan ($49 a month): practice and golf fitness plans in the app, a coach when you need one, and the Go Low Guarantee."
 raw: true
 no_cta: true
 ---
 <section class="hero" style="padding-bottom:32px">
 <div class="wrap" style="text-align:center">
-<span class="pill-tag">App Plan · Monthly · $39 a month</span>
+<span class="pill-tag">App Plan · Monthly · $49 a month</span>
 <h1>Complete the player survey <em>to get started</em></h1>
-<p class="lede" style="margin:20px auto 0">Tell us about your game. Your answers help set up your practice and fitness plans in the Under Par app. This plan does not include a personal coach.</p>
+<p class="lede" style="margin:20px auto 0">Tell us about your game. Your answers help set up your practice and fitness plans in the Under Par app. The App Plan includes a coach when you need one and the Go Low Guarantee.</p>
 </div>
 </section>
 <section style="padding-bottom:72px">
@@ -18,16 +18,6 @@ no_cta: true
 <div class="form-wrap">
 {{SIGNUP_FORM_MONTHLY}}
 </div>
-<p class="fine" style="text-align:center">Wrong plan? <a href="/pages/join-today">Compare plans</a> · Questions? <a href="mailto:team@underpargolfapp.com">team@underpargolfapp.com</a></p>
-</div>
-</section>
-<section class="band band-surface">
-<div class="wrap" style="max-width:820px">
-<div class="guarantee" style="text-align:center">
-<p class="kicker">Looking for a Personal Coach?</p>
-<h2>Unlimited Coaching is currently full</h2>
-<p style="color:var(--text-2)">Unlimited Coaching (${{FULL_PRICE}}/month) adds your own Under Par coach and plans built and adjusted by your coach. Join the waitlist and we'll reach out when a spot opens.</p>
-<a class="btn" href="{{WAITLIST}}">Join the Waitlist</a>
-</div>
+<p class="fine" style="text-align:center">Want a dedicated coach? <a href="{{WAITLIST}}">Join the Full Access waitlist</a> · Wrong plan? <a href="/pages/join-today">Compare plans</a> · Questions? <a href="mailto:team@underpargolfapp.com">team@underpargolfapp.com</a></p>
 </div>
 </section>

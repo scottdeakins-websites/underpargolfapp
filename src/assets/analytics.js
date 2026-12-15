@@ -1,6 +1,8 @@
-/* Google Analytics 4 (G-613N3YSD1G). Loads only on the production host. */
+/* Google Analytics 4 (G-613N3YSD1G) + Google Ads (AW-10839606048). Loads only on the production host. */
 (function () {
   var ID = "G-613N3YSD1G";
+  var ADS_ID = "AW-10839606048";
+  var ADS_PURCHASE = ADS_ID + "/AHd8CM3s95EYEKCG3bAo";
   var live = location.hostname === "underpargolfapp.com";
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { dataLayer.push(arguments); };
@@ -18,6 +20,7 @@
   document.head.appendChild(s);
   gtag("js", new Date());
   gtag("config", ID);
+  gtag("config", ADS_ID);
 
   // Clicks: plan / join buttons and app-store links. PDF downloads are tracked by
   // GA4 enhanced measurement (file_download), so they are not duplicated here.
@@ -32,19 +35,28 @@
     }
   }, true);
 
-  // Paid sign-up: Stripe returns people to /pages/welcome?plan=...
+  // Paid sign-up: Stripe returns people to /pages/welcome?plan=...&session_id=cs_...
   if (location.pathname === "/pages/welcome") {
-    var plan = new URLSearchParams(location.search).get("plan") === "annual" ? "annual" : "monthly";
-    var key = "up_purchase_sent_" + plan;
-    try {
-      if (!sessionStorage.getItem(key)) {
-        sessionStorage.setItem(key, "1");
-        upTrack("purchase", {
-          currency: "USD", value: plan === "annual" ? 374 : 39,
-          transaction_id: "web-" + plan + "-" + Date.now(),
-          items: [{ item_id: "app-" + plan, item_name: "App Plan (" + plan + ")", price: plan === "annual" ? 374 : 39, quantity: 1 }]
-        });
-      }
-    } catch (err) {}
+    var params = new URLSearchParams(location.search);
+    var plan = params.get("plan") === "annual" ? "annual" : "monthly";
+    var value = plan === "annual" ? 490 : 49;
+    var sessionId = params.get("session_id") || ("web-" + plan + "-" + Date.now());
+    // One count per payment: a reload (or reopening the page) must not count the sale twice.
+    var key = "up_purchase_sent_" + (params.get("session_id") || plan);
+    var seen = false;
+    try { seen = !!(sessionStorage.getItem(key) || localStorage.getItem(key)); } catch (err) {}
+    if (!seen) {
+      try { sessionStorage.setItem(key, "1"); if (params.get("session_id")) localStorage.setItem(key, "1"); } catch (err) {}
+      upTrack("purchase", {
+        currency: "USD", value: value, transaction_id: sessionId,
+        items: [{ item_id: "app-" + plan, item_name: "App Plan (" + plan + ")", price: value, quantity: 1 }]
+      });
+      gtag("event", "conversion", {
+        send_to: ADS_PURCHASE,
+        value: value,
+        currency: "USD",
+        transaction_id: sessionId
+      });
+    }
   }
 })();

@@ -2,7 +2,7 @@
 path: "/pages/workout"
 crumb: "Golf Workouts"
 title: "Golf Workout Plan in the App: Strength, Speed & Mobility | Under Par"
-description: "A golf-specific workout plan in the Under Par app: 4–6 days a week, 30–75 minutes, with demo videos, challenges and personal-best tracking. From $39/month."
+description: "A golf-specific workout plan in the Under Par app: 4–6 days a week, 30–75 minutes, with demo videos, challenges and personal-best tracking. From $49/month."
 raw: true
 ---
 <section class="hero">

@@ -380,3 +380,51 @@ details p{margin:10px 0 0;color:var(--text-2)}
 .app-strip .app-links{margin:0;max-width:420px}
 .steps .app-links{margin:14px 0 0}
 .post-hero.is-chart{aspect-ratio:auto;object-fit:contain;height:auto}
+
+/* Google Ads landing pages (/pages/golf-practice-plan, /pages/golf-training-program, /pages/golf-coaching-app) */
+.lp-hero{padding:36px 0 56px}
+.lp-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.lp-hero h1{font-size:clamp(34px,5.4vw,72px);margin:12px 0 14px}
+.lp-price{font-size:18px;color:var(--text-2);margin:0 0 18px}
+.lp-price strong{font:800 30px/1 var(--display);color:var(--text);margin-right:6px}
+.lp-cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin:0 0 20px}
+.lp-cta .btn{font-size:18px;padding:18px 30px}
+.lp-annual{font-size:15px;color:var(--text-2)}
+.lp-annual:hover{color:var(--text)}
+.lp-quotes{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.lp-quotes li{font-size:14px;line-height:1.4;color:var(--text-2);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:9px 12px}
+.lp-quotes strong{color:var(--text);margin-right:4px}
+.lp-stars{color:var(--lime);letter-spacing:1px;margin-right:6px;font-size:12px}
+.lp-who{color:var(--muted);white-space:nowrap}
+.lp-shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.lp-shots img{width:100%;height:auto;aspect-ratio:400/476;object-fit:cover;object-position:top;border-radius:14px;background:#fff}
+.lp-feats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.lp-feats div{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px}
+.lp-feats h3{font-size:22px;margin-bottom:.3em}
+.lp-feats p{margin:0;color:var(--text-2);font-size:16px}
+.lp-sticky{display:none}
+.plan-choice{border:1px solid var(--line-2);border-radius:14px;padding:14px 16px;margin:8px 0 14px;display:grid;gap:8px}
+.plan-choice legend{font-weight:700;padding:0 6px}
+.plan-choice label{display:flex;align-items:center;gap:10px;font-weight:400;margin:0}
+.plan-choice input{accent-color:var(--lime);width:18px;height:18px}
+@media (max-width:860px){
+  .lp-hero{padding:16px 0 40px}
+  .lp-grid{display:flex;flex-direction:column;gap:0}
+  .lp-copy{display:contents}
+  .lp-hero .pill-tag{order:1;align-self:flex-start;margin:0}
+  .lp-hero h1{order:2;font-size:clamp(32px,9vw,44px);margin:10px 0 8px}
+  .lp-price{order:3;font-size:15px;margin-bottom:12px}
+  .lp-price strong{font-size:26px}
+  .lp-shots{order:4;gap:8px;margin-bottom:14px}
+  .lp-shots img{aspect-ratio:400/300;border-radius:10px}
+  .lp-cta{order:5;margin-bottom:12px}
+  .lp-cta .btn{flex:1 1 100%;text-align:center;padding:16px}
+  .lp-cta .lp-annual{flex:1 1 100%;text-align:center}
+  .lp-quotes{order:6;gap:6px}
+  .lp-quotes li{font-size:13px;padding:7px 10px}
+  .lp-feats{grid-template-columns:1fr}
+  .lp-sticky{display:block;position:fixed;left:0;right:0;bottom:0;z-index:25;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(12,17,14,.94);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .2s}
+  .lp-sticky.show{transform:none}
+  .lp-sticky .btn{display:block;text-align:center;padding:15px}
+  body.has-sticky .site-foot{padding-bottom:84px}
+}

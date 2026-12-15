@@ -7,9 +7,13 @@ Static site for underpargolfapp.com, deployed by Netlify from `main` (publishes 
 - Styles: `src/assets/style.css`
 - Rebuild after any change: `pip install markdown pyyaml && python3 src/build.py`, then commit `public/` too.
 
-## Sign-up link
-Every "Start" button goes to `/pages/join-today`. The sign-up button on that page uses `SIGNUP_URL`
-at the top of `src/build.py` — currently a placeholder email link. Swap in the Mighty Forms sign-up URL and rebuild.
+## Sign-up flow (Dec 2026: App Plan $49/mo, $490/yr)
+- Stripe links, prices and Zapier hooks are constants at the top of `src/build.py`.
+- Buy buttons (`data-buy`) go straight to Stripe with a `client_reference_id`; after paying, Stripe returns to
+  `/pages/welcome?plan=…&session_id=…`, where the player survey is shown with `session_id` as a hidden field.
+- The survey can also be done first (join pages and the bottom of each landing page), then Stripe.
+- `src/assets/forms.js` waits for the Zapier send (2.5 s fallback). The spam trap field is `hp_field_x`.
+- Google Ads landing pages (noindex): `/pages/golf-practice-plan`, `/pages/golf-training-program`, `/pages/golf-coaching-app`.
 
 ## SEO
 - Old Shopify URLs are kept (`/pages/...`, `/blogs/<topic>/<post>`), so rankings carry over when the domain moves.

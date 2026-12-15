@@ -16,15 +16,16 @@ SITE = "https://underpargolfapp.com"
 SIGNUP_URL = "/pages/join-the-under-par-team-standard-monthly"
 SIGNUP_HOOK = "https://hooks.zapier.com/hooks/catch/14135922/GR2gIjxFGDGVsGBn/"
 WAITLIST_HOOK = "https://hooks.zapier.com/hooks/catch/14135922/kTnxdywUZHkrCRNx/"
-STRIPE_MONTHLY = "https://buy.stripe.com/eVq6oG0GweQg1N10sr6Na1h"
-STRIPE_ANNUAL = "https://buy.stripe.com/6oUfZggFucI8ezNa316Na1i"
+STRIPE_MONTHLY = "https://buy.stripe.com/fZudR8dti6jKfDRcb96Na1j"
+STRIPE_ANNUAL = "https://buy.stripe.com/fZu4gyblabE477lejh6Na1k"
 MONTHLY_URL = "/pages/join-the-under-par-team-standard-monthly"
 ANNUAL_URL = "/pages/join-the-under-par-team-standard-annually"
-PRICE = 39
-ANNUAL_PRICE = 374
+PRICE = 49
+ANNUAL_PRICE = 490
 FULL_PRICE = 199
 WAITLIST = "/pages/wait-list"
 JOIN = "/pages/join-today"
+FONTS = "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
 
 CATEGORIES = {
     "the-blog": ("Practice", "Practice sessions and plans you can take straight to the range."),
@@ -164,7 +165,8 @@ def head(title, desc, path, schema, og_type="website", image=None):
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="{FONTS}" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="{FONTS}"></noscript>
 <link rel="stylesheet" href="/assets/style.css">
 <script src="/assets/analytics.js"></script>
 <script type="application/ld+json">{json.dumps(schema)}</script>
@@ -181,7 +183,7 @@ def header(path):
 <div class="wrap head-row">
 <a class="brand" href="/">{LOGO_IMG}</a>
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open Menu"><span></span><span></span><span></span></button>
-<nav class="nav" id="site-nav" aria-label="Main">{links}<a class="btn nav-cta" href="{JOIN}">Get Started</a></nav>
+<nav class="nav" id="site-nav" aria-label="Main">{links}<a class="btn nav-cta" href="{JOIN}">Join for ${PRICE}/mo</a></nav>
 </div>
 <script>
 (function(){{var b=document.querySelector('.menu-btn'),n=document.getElementById('site-nav');
@@ -193,13 +195,14 @@ b.addEventListener('click',function(){{var o=b.getAttribute('aria-expanded')==='
 
 
 def cta_band(heading="Ready to <em>Go Low?</em>", text=None):
-    text = text or (f"Structured practice and golf fitness plans in the Under Par app, from ${PRICE} a month. "
-                    f"Want a personal coach? Unlimited Coaching (${FULL_PRICE}/month) is currently full, so join the waitlist.")
+    text = text or (f"Structured practice and golf fitness plans in the Under Par app, a coach when you need one, "
+                    f"and the Go Low Guarantee. ${PRICE} a month or ${ANNUAL_PRICE} a year.")
     return f"""<section class="cta-band">
 <div class="wrap">
 <h2>{heading}</h2>
 <p>{text}</p>
-<div class="hero-actions" style="justify-content:center"><a class="btn" href="{JOIN}">Get Started</a><a class="btn btn-ghost" href="{WAITLIST}">Join the Coaching Waitlist</a></div>
+<div class="hero-actions" style="justify-content:center"><a class="btn" href="{JOIN}">Get the App Plan for ${PRICE}/mo</a></div>
+<p class="fine"><a href="{WAITLIST}">Join the Full Access waitlist</a></p>
 </div>
 </section>
 """
@@ -244,7 +247,7 @@ def footer():
 <div class="wrap foot-grid">
 <div class="foot-brand"><a class="brand" href="/">{LOGO_IMG}</a>
 <p class="foot-tag">Put in the work. <em>Go low.</em></p>
-<p class="foot-blurb">Golf practice and fitness plans in the Under Par app, plus Unlimited Coaching for players who want a coach in their corner.</p>
+<p class="foot-blurb">Golf practice and fitness plans in the Under Par app, with a coach when you need one.</p>
 <div class="foot-contact">
 <a href="https://maps.google.com/?q=121+N.+Wayne+Avenue,+Suite+201,+Wayne,+PA+19087" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>121 N. Wayne Avenue, Suite 201<br>Wayne, PA 19087</span></a>
 <a href="mailto:team@underpargolfapp.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>team@underpargolfapp.com</span></a>
@@ -285,13 +288,12 @@ WEBSITE = {"@type": "WebSite", "@id": SITE + "/#website", "name": "Under Par Gol
 SERVICE = {"@type": "Service", "name": "Under Par golf practice and fitness plans", "serviceType": "Online golf practice and fitness plans",
            "provider": {"@id": SITE + "/#org"}, "areaServed": "Worldwide",
            "offers": [
-               {"@type": "Offer", "name": "App plan, monthly", "price": str(PRICE), "priceCurrency": "USD",
-                "description": "Online practice and fitness plans in the Under Par app, billed monthly"},
-               {"@type": "Offer", "name": "App plan, annual", "price": str(ANNUAL_PRICE), "priceCurrency": "USD",
-                "description": "Online practice and fitness plans in the Under Par app, billed yearly"},
-               {"@type": "Offer", "name": "Unlimited Coaching", "price": str(FULL_PRICE), "priceCurrency": "USD",
-                "availability": "https://schema.org/OutOfStock",
-                "description": "Personal coaching plus practice and fitness plans. Currently full; waitlist open."}]}
+               {"@type": "Offer", "name": "App Plan, monthly", "price": str(PRICE), "priceCurrency": "USD",
+                "url": SITE + JOIN, "availability": "https://schema.org/InStock",
+                "description": "Practice and golf fitness plans in the Under Par app, coach access as needed and the Go Low Guarantee, billed monthly"},
+               {"@type": "Offer", "name": "App Plan, annual", "price": str(ANNUAL_PRICE), "priceCurrency": "USD",
+                "url": SITE + JOIN, "availability": "https://schema.org/InStock",
+                "description": "The App Plan billed yearly: 2 months free"}]}
 
 
 def crumbs(trail):
@@ -305,8 +307,9 @@ def write(path, doc):
     target.write_text(doc)
 
 
-FULL_NOTE = (f'<div class="callout full-note"><p><strong>Personal coaching is part of Unlimited Coaching, our full monthly coaching plan (${FULL_PRICE}/month) with unlimited reviews from your coach. It is currently full.</strong> The ${PRICE}/month app plan includes the online practice and fitness plans, '
-             f'not access to a coach. <a href="{WAITLIST}">Join the Unlimited Coaching waitlist</a>.</p></div>')
+FULL_NOTE = (f'<div class="callout full-note"><p><strong>The App Plan (${PRICE}/month) includes access to a coach when you need one, plus the Go Low Guarantee.</strong> '
+             f'Want your own dedicated coach with unlimited swing reviews? That\'s Full Access, which is currently full. '
+             f'<a href="{WAITLIST}">Join the Full Access waitlist</a>.</p></div>')
 
 
 SKILLS = [("driver", "Driver"), ("fairway_woods_hybrids", "Fairway Woods / Hybrids"), ("irons", "Irons"), ("wedges", "Wedges"),
@@ -317,14 +320,29 @@ def opts(values, placeholder="Choose…"):
     return f'<option value="" disabled selected>{placeholder}</option>' + "".join(f'<option>{v}</option>' for v in values)
 
 
-def signup_form(plan):
+def signup_form(plan, mode="checkout"):
+    """mode: "checkout" = survey, then Stripe (plan fixed); "choose" = survey with a plan picker, then Stripe
+    (landing pages); "welcome" = survey after payment (no Stripe step, carries session_id)."""
     checkout = STRIPE_ANNUAL if plan == "annual" else STRIPE_MONTHLY
     price = f"${ANNUAL_PRICE} a year" if plan == "annual" else f"${PRICE} a month"
+    if mode == "welcome":
+        last_hint = '<input type="hidden" name="session_id" value=""><p class="hint">This sets up your practice and fitness plans in the app. Use the email you want to log in to the app with.</p>'
+        submit = "Finish Setup"
+    elif mode == "choose":
+        last_hint = (f'<fieldset class="plan-choice"><legend>Your plan</legend>'
+                     f'<label><input type="radio" name="plan_choice" value="monthly" checked><span><strong>${PRICE}/month</strong> · cancel anytime</span></label>'
+                     f'<label><input type="radio" name="plan_choice" value="annual"><span><strong>${ANNUAL_PRICE}/year</strong> · 2 months free</span></label></fieldset>'
+                     '<p class="hint">Next you\'ll pay on Stripe\'s secure checkout. Your answers set up your practice and fitness plans in the app.</p>')
+        submit = "Continue to Secure Payment"
+    else:
+        last_hint = f'<p class="hint">Next you\'ll pay {price} on Stripe\'s secure checkout. Your answers set up your practice and fitness plans in the app.</p>'
+        submit = "Continue to Secure Payment"
     ratings = "".join(
         f'<div class="rate"><span class="rate-label">{label}</span><div class="rate-opts" role="radiogroup" aria-label="{label}">'
         + "".join(f'<label><input type="radio" name="{key}" value="{n}"{" required" if n == 1 else ""} data-msg="Rate your {label.lower()} from 1 to 5."><span>{n}</span></label>' for n in range(1, 6))
         + "</div></div>" for key, label in SKILLS)
-    return f"""<form class="up-form up-signup" data-plan="{plan}" data-hook="{SIGNUP_HOOK}" data-checkout="{checkout}" novalidate>
+    done = ' data-done="survey-done"' if mode == "welcome" else ""
+    return f"""<form class="up-form up-signup" data-plan="{plan}" data-mode="{mode}"{done} data-hook="{SIGNUP_HOOK}" data-checkout="{checkout}" data-checkout-monthly="{STRIPE_MONTHLY}" data-checkout-annual="{STRIPE_ANNUAL}" novalidate>
 <ol class="progress"><li class="on">Your Game</li><li>Your Goals</li><li>About You</li></ol>
 <fieldset class="step"><legend>Rate each part of your game</legend><p class="hint">1 = needs a lot of work · 5 = a real strength</p>
 <div class="rate-grid">{ratings}</div></fieldset>
@@ -342,11 +360,11 @@ def signup_form(plan):
 <label>Last name<input name="last_name" autocomplete="family-name" required data-msg="Enter your last name."></label></div>
 <div class="row2"><label>Email<input type="email" name="email" autocomplete="email" required data-msg="Enter a valid email address."></label>
 <label>Phone <span class="opt">(optional)</span><input type="tel" name="phone" autocomplete="tel"></label></div>
-<label class="trap" aria-hidden="true">Company<input name="company" tabindex="-1" autocomplete="off"></label>
-<p class="hint">Next you'll pay {price} on Stripe's secure checkout. Your answers set up your practice and fitness plans in the app. This plan doesn't include a personal coach.</p>
+<label class="trap" aria-hidden="true">Leave this empty<input name="hp_field_x" tabindex="-1" autocomplete="off"></label>
+{last_hint}
 </fieldset>
 <p class="form-error" role="alert" hidden></p>
-<div class="form-nav"><button type="button" class="btn btn-ghost back" hidden>Back</button><button type="button" class="btn next">Next</button><button type="submit" class="btn submit" hidden>Continue to Secure Payment</button></div>
+<div class="form-nav"><button type="button" class="btn btn-ghost back" hidden>Back</button><button type="button" class="btn next">Next</button><button type="submit" class="btn submit" hidden>{submit}</button></div>
 </form>
 <script src="/assets/forms.js" defer></script>"""
 
@@ -359,13 +377,36 @@ def waitlist_form():
 <label>Phone <span class="opt">(optional)</span><input type="tel" name="phone" autocomplete="tel"></label></div>
 <label>Typical golf score <span class="opt">(optional)</span><input type="number" name="typical_score" min="50" max="160" inputmode="numeric" placeholder="e.g. 85"></label>
 <label>What do you want to work on with a coach? <span class="opt">(optional)</span><textarea name="goals" rows="3"></textarea></label>
-<label class="trap" aria-hidden="true">Company<input name="company" tabindex="-1" autocomplete="off"></label>
+<label class="trap" aria-hidden="true">Leave this empty<input name="hp_field_x" tabindex="-1" autocomplete="off"></label>
 <p class="form-error" role="alert" hidden></p>
-<div class="form-nav"><button type="submit" class="btn submit">Join the Unlimited Coaching Waitlist</button></div>
+<div class="form-nav"><button type="submit" class="btn submit">Join the Full Access Waitlist</button></div>
 </form>
 <div id="waitlist-done" class="form-done" hidden><p class="kicker">You're on the list</p><h2>Thanks, <span class="who"></span>.</h2>
-<p>We'll email you as soon as a Unlimited Coaching spot opens. In the meantime, the <a href="/pages/join-today">App Plan</a> gets you practice and fitness plans today from ${PRICE}/month.</p></div>
+<p>We'll email you as soon as a Full Access spot opens. In the meantime, the <a href="/pages/join-today">App Plan</a> gets you practice and fitness plans today from ${PRICE}/month.</p></div>
 <script src="/assets/forms.js" defer></script>"""
+
+
+def buy_button(plan, ghost=False, label=None, cls=""):
+    """A buy button that goes straight to Stripe. forms.js adds client_reference_id and fires begin_checkout."""
+    url = STRIPE_ANNUAL if plan == "annual" else STRIPE_MONTHLY
+    label = label or (f"Or pay ${ANNUAL_PRICE}/year (2 months free)" if plan == "annual" else f"Join for ${PRICE}/mo")
+    classes = " ".join(c for c in ["btn", "buy-btn", "btn-ghost" if ghost else "", cls] if c)
+    return f'<a class="{classes}" href="{url}" data-buy="{plan}" rel="nofollow">{label}</a>'
+
+
+LP_QUOTES = [("20 → 13", "The practice is fun, it changes every few weeks and I'm seeing the results on the course.", "Ian N."),
+             ("4 career lows", "I have shot 4 new career lows in the first 3 months of working with the Under Par programming.", "Paul F."),
+             ("Career-low 77", "Within 3 weeks of starting the Break 80 program I shot a career low 77.", "Curtis D.")]
+
+
+def lp_quotes():
+    return ('<ul class="lp-quotes" aria-label="Player results">' + "".join(
+        f'<li><span class="lp-stars" aria-hidden="true">★★★★★</span><strong>{esc(r)}</strong> “{esc(q)}” <span class="lp-who">{esc(w)}</span></li>'
+        for r, q, w in LP_QUOTES) + '</ul>')
+
+
+def sticky_buy():
+    return f'<div class="lp-sticky">{buy_button("monthly", label=f"Join for ${PRICE}/mo")}</div>'
 
 
 def render(text):
@@ -375,6 +416,9 @@ def render(text):
             .replace("{{FULL_PRICE}}", str(FULL_PRICE)).replace("{{WAITLIST}}", WAITLIST)
             .replace("{{FULL_ACCESS}}", FULL_NOTE).replace("{{CDN}}", SHOP).replace("{{ART}}", ART).replace("{{SIGNUP_HOOK}}", SIGNUP_HOOK).replace("{{WAITLIST_HOOK}}", WAITLIST_HOOK).replace("{{STRIPE_MONTHLY}}", STRIPE_MONTHLY).replace("{{STRIPE_ANNUAL}}", STRIPE_ANNUAL)
             .replace("{{SIGNUP_FORM_MONTHLY}}", signup_form("monthly")).replace("{{SIGNUP_FORM_ANNUAL}}", signup_form("annual"))
+            .replace("{{SIGNUP_FORM_CHOOSE}}", signup_form("monthly", "choose")).replace("{{SIGNUP_FORM_WELCOME}}", signup_form("monthly", "welcome"))
+            .replace("{{BUY_MONTHLY}}", buy_button("monthly")).replace("{{BUY_ANNUAL}}", buy_button("annual", ghost=True))
+            .replace("{{LP_QUOTES}}", lp_quotes()).replace("{{STICKY_BUY}}", sticky_buy())
             .replace("{{WAITLIST_FORM}}", waitlist_form()).replace("{{APP_LINKS}}", app_links()).replace("{{APP_LINKS_PLAIN}}", app_links(False)))
 
 
@@ -470,8 +514,8 @@ def build():
 <div class="prose">{render(p['html'])}{faq_html}</div>
 {author_box(p.get("author"))}
 <aside class="coach-note"><h2>Want sessions like this every week?</h2>
-<p>The Under Par app gives you structured practice and golf fitness plans with video drills and results tracking, from ${PRICE} a month. Personal coaching is our Unlimited Coaching plan (${FULL_PRICE}/month), currently full with a waitlist.</p>
-<a class="btn" href="{JOIN}">See Plans</a></aside>
+<p>The Under Par App Plan gives you structured practice and golf fitness plans with video drills, results tracking and a coach when you need one, backed by the Go Low Guarantee. ${PRICE} a month.</p>
+<a class="btn" href="{JOIN}">Get the App Plan</a></aside>
 </article>
 <section class="wrap related"><h2>Keep reading</h2><div class="post-grid">{"".join(card(x) for x in related)}</div></section>
 """

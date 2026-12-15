@@ -1,8 +1,8 @@
 ---
 path: "/"
 crumb: "Home"
-title: "Under Par Golf: Golf Practice Plans & Training App from $39/mo"
-description: "Under Par Golf: structured golf practice plans and golf fitness plans in the Under Par app, from $39 a month with the Go Low Guarantee. Unlimited Coaching ($199/month) is currently full; join the waitlist."
+title: "Under Par Golf: Golf Practice Plan & Training App | $49/mo"
+description: "The Under Par App Plan: weekly golf practice plans, a golf fitness plan, video drills and a coach when you need one, backed by the Go Low Guarantee. $49/month or $490/year."
 raw: true
 featured:
   - /blogs/the-blog/best-1-hour-golf-practice-session
@@ -15,20 +15,20 @@ featured:
 </video>
 <div class="wrap hero-grid">
 <div>
-<span class="pill-tag">Practice + Fitness Plans · From ${{PRICE}}/Month</span>
+<span class="pill-tag">The App Plan · ${{PRICE}}/Month</span>
 <h1>Golf Coaching, <br><em>Modernized.</em></h1>
-<p class="lede">Structured practice plans and a golf-specific fitness plan in the Under Par app, with video drills and results tracking. All for ${{PRICE}} a month.</p>
+<p class="lede">Structured practice plans and a golf-specific fitness plan in the Under Par app, with video drills, results tracking and a coach when you need one. Backed by the Go Low Guarantee. All for ${{PRICE}} a month.</p>
 <div class="hero-actions">
-<a class="btn" href="{{JOIN}}">Get Started</a>
+<a class="btn" href="{{JOIN}}">Get the App Plan for ${{PRICE}}/mo</a>
 <a class="btn btn-ghost" href="/pages/sample-practice-plan">See a Sample Plan</a>
 </div>
 <div class="stats">
-<div><div class="n">${{PRICE}}</div><div class="l">a month, everything<br>in the app</div></div>
+<div><div class="n">${{PRICE}}</div><div class="l">a month, or ${{ANNUAL_PRICE}}/yr<br>with 2 months free</div></div>
 <div><div class="n">1–7</div><div class="l">practice days a week,<br>built around your schedule</div></div>
 <div><div class="n">4–6</div><div class="l">golf workouts a week<br>with demo videos</div></div>
 </div>
 </div>
-<div class="phone"><img src="/assets/img/Under_Par_Screen_Shot.webp" srcset="/assets/img/Under_Par_Screen_Shot.webp 1x, /assets/img/Under_Par_Screen_Shot.webp 2x" alt="The Under Par app showing a player's practice plan from their coach"></div>
+<div class="phone"><img src="/assets/img/Under_Par_Screen_Shot.webp" srcset="/assets/img/Under_Par_Screen_Shot.webp 1x, /assets/img/Under_Par_Screen_Shot.webp 2x" alt="The Under Par app showing a weekly practice plan" fetchpriority="high"></div>
 </div>
 </section>
 
@@ -43,10 +43,10 @@ featured:
 <p class="kicker">How It Works</p>
 <h2>From range rat<br>to lower scores</h2>
 <ol class="steps">
-<li><div class="n">01</div><h3>Sign Up</h3><p>Pick monthly or annual and complete the player survey about your game and goals.</p></li>
+<li><div class="n">01</div><h3>Sign Up</h3><p>Pick monthly or annual and tell us about your game and goals in a short player survey.</p></li>
 <li><div class="n">02</div><h3>Get Your Plans</h3><p>Structured weekly practice and golf fitness plans in the Under Par app.</p></li>
 <li><div class="n">03</div><h3>Practice and Train</h3><p>Follow the sessions with video drills. Log your results and track personal bests.</p></li>
-<li><div class="n">04</div><h3>Track Progress</h3><p>Beat your scores week to week. Want a coach reviewing it all? Join the Unlimited Coaching waitlist.</p></li>
+<li><div class="n">04</div><h3>Track Progress</h3><p>Beat your scores week to week, and message a coach when you get stuck.</p></li>
 </ol>
 </div>
 </section>
@@ -54,15 +54,15 @@ featured:
 <section class="band band-light">
 <div class="wrap">
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px">
-<div><p class="kicker">App Plans + Unlimited Coaching</p><h2 style="margin:0">Your complete game</h2></div>
-<a class="btn btn-dark" href="{{JOIN}}">Compare Plans</a>
+<div><p class="kicker">Inside the App Plan</p><h2 style="margin:0">Your complete game</h2></div>
+<a class="btn btn-dark" href="{{JOIN}}">Get the App Plan</a>
 </div>
 <div class="cards">
 <a class="card" href="/pages/practice-plan"><h3>Practice Plan</h3><p>Structured weekly practice, built around your schedule and goals.</p></a>
 <a class="card" href="/pages/workout"><h3>Golf Workouts</h3><p>Golf-specific fitness for speed, rotation and durability.</p></a>
-<a class="card" href="/pages/swing-coaching"><h3>Swing Coaching</h3><p>Video feedback from your own coach. <span class="full-tag">Unlimited Coaching</span></p></a>
-<a class="card" href="/pages/playing-strategies"><h3>Playing Strategy</h3><p>Round reviews and game plans. <span class="full-tag">Unlimited Coaching</span></p></a>
-<a class="card" href="/pages/mindset-coaching"><h3>Mindset</h3><p>Routines that hold up under pressure. <span class="full-tag">Unlimited Coaching</span></p></a>
+<a class="card" href="/pages/swing-coaching"><h3>Coach Access</h3><p>A coach to answer questions and point you in the right direction when you need one.</p></a>
+<a class="card" href="/pages/playing-strategies"><h3>Playing Strategy</h3><p>Course management sessions and game plans.</p></a>
+<a class="card" href="/pages/mindset-coaching"><h3>Mindset</h3><p>Routines that hold up under pressure.</p></a>
 </div>
 </div>
 </section>
@@ -99,8 +99,8 @@ featured:
 <section class="band band-surface">
 <div class="wrap" style="text-align:center">
 <p class="kicker">Plans and Pricing</p>
-<h2>Pick the plan that fits</h2>
-<div class="vs vs-3" style="text-align:left">
+<h2>Better than a lesson a month</h2>
+<div class="vs vs-3 vs-2" style="text-align:left">
 <div class="muted">
 <div class="plan-head"><h3>Traditional Lesson</h3></div>
 <div class="price">$99<small> / 1 hour</small></div>
@@ -114,29 +114,19 @@ featured:
 <div class="featured">
 <div class="plan-head"><span class="badge">AVAILABLE NOW</span><h3>App Plan</h3></div>
 <div class="price">${{PRICE}}<small> / month</small></div>
-<p class="plan-sub">or ${{ANNUAL_PRICE}}/year (save $94)</p>
+<p class="plan-sub">or ${{ANNUAL_PRICE}}/year (2 months free)</p>
 <ul class="checklist">
 <li>Weekly practice plans</li>
 <li>Golf fitness plan</li>
 <li>Video drills on demand</li>
 <li>Personal-best tracking</li>
+<li>A coach when you need one</li>
 <li>The Go Low Guarantee</li>
 </ul>
-<a class="btn" href="{{JOIN}}">Get Started</a>
+<a class="btn" href="{{JOIN}}">Get the App Plan</a>
 </div>
-<div class="plan is-full">
-<div class="plan-head"><span class="full-tag">Currently Full</span><h3>Unlimited Coaching</h3></div>
-<div class="price">${{FULL_PRICE}}<small> / month</small></div>
-<p class="plan-sub">App plus your own coach</p>
-<ul class="checklist">
-<li>All App Plan features</li>
-<li>Your own coach</li>
-<li>Plans built by your coach</li>
-<li>Unlimited swing reviews</li>
-<li>The Go Low Guarantee</li>
-</ul>
-<a class="btn btn-ghost" href="{{WAITLIST}}">Join the Waitlist</a>
 </div>
+<p class="fine" style="margin-top:28px">Want a dedicated coach with unlimited swing reviews? <a href="{{WAITLIST}}">Join the Full Access waitlist</a>.</p>
 </div>
 </section>
 
@@ -144,7 +134,7 @@ featured:
 <div class="wrap media-split">
 <div>
 <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-<p class="kicker">Unlimited Coaching Players</p>
+<p class="kicker">Under Par Players</p>
 <blockquote class="big-quote" style="margin-left:0">“I shot a career-low 77 within three weeks of starting.”</blockquote>
 <div style="font-weight:600">Curtis D. <span style="color:var(--muted);font-weight:400">· 6 handicap</span></div>
 <div class="quotes" style="grid-template-columns:1fr 1fr;margin-top:32px">
@@ -154,10 +144,10 @@ featured:
 <p style="margin-top:24px"><a href="/pages/player-testimonials">More Player Testimonials →</a></p>
 </div>
 <div class="guarantee">
-<p class="kicker">Every Plan · The Go Low Guarantee</p>
+<p class="kicker">App Plan · The Go Low Guarantee</p>
 <h2>Two strokes in six months, or the next six are free.</h2>
-<p style="color:var(--text-2)">Every Under Par plan comes with it. After six months, if you haven't cut at least two strokes off your handicap, your next six months are on us.</p>
-<a class="btn" href="{{JOIN}}">See Plans</a>
+<p style="color:var(--text-2)">The App Plan comes with it. Put in the work for six months, and if you haven't cut at least two strokes off your handicap, your next six months are on us.</p>
+<a class="btn" href="{{JOIN}}">Get the App Plan</a>
 </div>
 </div>
 </section>
