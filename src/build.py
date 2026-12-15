@@ -183,7 +183,7 @@ def header(path):
 <div class="wrap head-row">
 <a class="brand" href="/">{LOGO_IMG}</a>
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open Menu"><span></span><span></span><span></span></button>
-<nav class="nav" id="site-nav" aria-label="Main">{links}<a class="btn nav-cta" href="{JOIN}">Join for ${PRICE}/mo</a></nav>
+<nav class="nav" id="site-nav" aria-label="Main">{links}<a class="btn nav-cta" href="{JOIN}">Join Today</a></nav>
 </div>
 <script>
 (function(){{var b=document.querySelector('.menu-btn'),n=document.getElementById('site-nav');
@@ -406,7 +406,7 @@ def lp_quotes():
 
 
 def sticky_buy():
-    return f'<div class="lp-sticky"><a class="btn" href="#survey" data-pick="monthly">Start My Plan · ${PRICE}/mo</a></div>'
+    return f'<div class="lp-sticky"><a class="btn" href="#survey" data-pick="monthly">Start My Plan</a></div>'
 
 
 def render(text):
