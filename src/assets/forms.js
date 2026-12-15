@@ -44,7 +44,16 @@
       "client_reference_id=" + encodeURIComponent(ref);
   }
 
-  // Buy buttons: straight to Stripe (no survey first). The survey is then on the welcome page.
+  // "Start" buttons on landing pages: jump to the survey with monthly or annual already picked
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[data-pick]");
+    if (!a) return;
+    var radio = document.querySelector('input[name="plan_choice"][value="' + a.getAttribute("data-pick") + '"]');
+    if (radio) radio.checked = true;
+    if (window.upTrack) upTrack("join_click", { link_text: (a.textContent || "").trim().slice(0, 60), plan: a.getAttribute("data-pick"), page_path: location.pathname });
+  });
+
+  // Buy buttons (data-buy, not used on the site right now): straight to Stripe (no survey first). The survey is then on the welcome page.
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("a[data-buy]");
     if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;

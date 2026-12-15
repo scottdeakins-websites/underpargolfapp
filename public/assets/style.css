@@ -428,3 +428,16 @@ details p{margin:10px 0 0;color:var(--text-2)}
   .lp-sticky .btn{display:block;text-align:center;padding:15px}
   body.has-sticky .site-foot{padding-bottom:84px}
 }
+
+.lp-narrow{max-width:860px}
+.lp-pains{list-style:none;padding:0;margin:24px 0 28px;display:grid;gap:12px}
+.lp-pains li{position:relative;padding:14px 16px 14px 46px;background:var(--bg);border:1px solid var(--line);border-radius:12px;color:var(--text-2)}
+.lp-pains li:before{content:"✕";position:absolute;left:16px;top:14px;color:#ff7a6b;font-weight:700}
+.lp-sign{display:flex;align-items:center;gap:14px;margin-top:20px}
+.lp-sign img{width:56px;height:56px;border-radius:50%;object-fit:cover}
+.lp-sign span{display:block;color:var(--muted);font-size:14px}
+.lp-phone{max-width:340px;border-radius:20px;background:#fff}
+.lp-week td:last-child,.lp-week th:last-child{white-space:nowrap}
+.lp-survey{scroll-margin-top:70px}
+#survey{scroll-margin-top:70px}
+html{scroll-behavior:smooth}

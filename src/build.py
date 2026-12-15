@@ -406,7 +406,7 @@ def lp_quotes():
 
 
 def sticky_buy():
-    return f'<div class="lp-sticky">{buy_button("monthly", label=f"Join for ${PRICE}/mo")}</div>'
+    return f'<div class="lp-sticky"><a class="btn" href="#survey" data-pick="monthly">Start My Plan · ${PRICE}/mo</a></div>'
 
 
 def render(text):
