@@ -163,6 +163,10 @@ def head(title, desc, path, schema, og_type="website", image=None):
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@UnderParCoach">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/assets/site.webmanifest">
+<meta name="theme-color" content="#0C110E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="style" href="{FONTS}" onload="this.onload=null;this.rel='stylesheet'">
@@ -571,6 +575,7 @@ def build():
     today = datetime.date.today().isoformat()
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                      + "".join(f"<url><loc>{SITE}{'' if u == '/' else u}</loc><lastmod>{today}</lastmod></url>\n" for u in sitemap) + "</urlset>\n")
+    shutil.copy(OUT / "assets" / "favicon.ico", OUT / "favicon.ico")
     (OUT / "robots.txt").write_text(f"User-agent: *\nDisallow: /404\n\nSitemap: {SITE}/sitemap.xml\n")
     print(f"Built {len(pages)} pages, {len(CATEGORIES)} topic hubs, {len(posts)} posts -> {OUT}")
 
