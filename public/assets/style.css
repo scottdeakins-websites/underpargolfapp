@@ -575,3 +575,4 @@ html{scroll-behavior:smooth}
 @media (max-width:640px){.press-left{gap:12px 22px}.press-left span{flex:1 1 100%}.press-left a{font-size:20px}}
 @media (min-width:861px){.lp-press{gap:12px 16px;justify-content:space-between}.lp-press a{gap:10px}.lp-press a small{display:none}.lp-press a strong{font-size:17px}.lp-press .lp-logo{height:46px;min-width:46px}.lp-press .lp-logo img{height:38px}.lp-press .lp-logo-wide img{height:24px}.lp-press .lp-logo-tile{width:46px}.lp-press .lp-logo-tile img{height:46px;width:46px}}
 @media (max-width:860px){.lp-press{align-items:flex-start}}
+@media (min-width:861px){.lp-press{flex-wrap:wrap;justify-content:flex-start;gap:12px 24px}.lp-press .lp-logo-wide+span{display:none}}
