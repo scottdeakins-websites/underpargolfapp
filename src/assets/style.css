@@ -456,9 +456,8 @@ html{scroll-behavior:smooth}
 .lp-cta{margin-bottom:8px}
 .lp-hero-img img{width:100%;max-width:560px;margin:0 auto;height:auto}
 .lp-hero-img.is-photo img{border-radius:24px;filter:grayscale(.15)}
-.lp-press{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--surface)}
-.lp-press .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 40px;padding-top:20px;padding-bottom:20px}
-.lp-press-label{font:700 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.lp-press{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin:4px 0 20px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.lp-press-label{flex:1 1 100%;font:700 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .lp-press a{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text)}
 .lp-press svg{width:40px;height:40px;padding:9px;border-radius:50%;background:var(--lime);fill:#0C110E;flex:none}
 .lp-press strong{display:block;font:800 20px/1 var(--display);text-transform:uppercase;letter-spacing:.02em}
@@ -497,13 +496,21 @@ html{scroll-behavior:smooth}
 @media (max-width:1000px){.lp-tgrid{grid-template-columns:1fr 1fr}}
 @media (max-width:860px){
   .lp-sub{order:3;font-size:16px;margin-bottom:12px}
-  .lp-hero-img{order:6;margin:4px 0 16px}
+  .lp-hero-img{order:7;margin:4px 0 16px}
   .lp-hero-img img{width:222px;height:250px;margin:0 auto}
   .lp-hero-img.is-photo img{width:100%;height:220px;object-fit:cover}
   .lp-copy .lp-cta{order:4}
   .lp-copy .lp-price-note{order:5;text-align:center;margin-bottom:12px}
-  .lp-quotes{order:7}
-  .lp-press .wrap{justify-content:flex-start;gap:14px 24px}
+  .lp-quotes{order:8}
+  .lp-press{order:6;gap:10px;margin:0 0 14px;padding:12px 0;justify-content:space-between}
+  .lp-press-label{text-align:center}
+  .lp-press a{flex:1;flex-direction:column;gap:6px;text-align:center}
+  .lp-press a strong{font-size:16px}
+  .lp-press a small{display:none}
+  .lp-press .lp-logo{height:44px;min-width:44px}
+  .lp-press .lp-logo img{height:36px}
+  .lp-press .lp-logo-wide img{height:20px}
+  .lp-press .lp-logo-tile{width:44px}.lp-press .lp-logo-tile img{height:44px;width:44px}
   .lp-letter{grid-template-columns:1fr;gap:24px;text-align:left}
   .lp-coach{width:220px;height:220px;margin:0 auto}
   .lp-two,.lp-videos,.lp-tgrid{grid-template-columns:1fr}
@@ -526,7 +533,6 @@ html{scroll-behavior:smooth}
 /* Landing pages: sample week, drill card, coach chat, free PDF */
 #sample-week,#coach-example,#free-plan{scroll-margin-top:70px}
 .lp-more{color:var(--text);font-weight:600;padding:8px 4px}
-.lp-hero-img.is-shot img{max-width:440px;border-radius:24px;border:6px solid var(--line-2);display:block}
 .prose.lp-wide{max-width:none}
 .lp-sample h2{margin-bottom:.35em}
 .lp-days td:last-child,.lp-lifts td:nth-child(2){white-space:nowrap}
@@ -553,7 +559,6 @@ html{scroll-behavior:smooth}
 .up-form .lp-consent{margin:14px 0 0;font-size:14px}
 @media (max-width:860px){
   .lp-more{flex:1 1 100%;text-align:center;padding:4px}
-  .lp-hero-img.is-shot img{width:100%;max-width:100%;height:auto;aspect-ratio:505/435;border-width:4px}
   .lp-chat-grid,.lp-pdf{grid-template-columns:1fr;gap:28px}
   .lp-drill{padding:20px 18px}
   .lp-drill dl div{grid-template-columns:1fr;gap:2px}
@@ -562,3 +567,11 @@ html{scroll-behavior:smooth}
   .lp-lifts td:nth-child(2){white-space:normal}
   .lp-wide .lp-lifts{font-size:14px}
 }
+.lp-why{margin-bottom:8px}
+.lp-why div{background:var(--bg)}
+.press-left{justify-content:flex-start;padding:18px 0;margin:24px 0}
+.press-left a{font-size:22px}
+@media print{.press{display:none}}
+@media (max-width:640px){.press-left{gap:12px 22px}.press-left span{flex:1 1 100%}.press-left a{font-size:20px}}
+@media (min-width:861px){.lp-press{gap:12px 16px;justify-content:space-between}.lp-press a{gap:10px}.lp-press a small{display:none}.lp-press a strong{font-size:17px}.lp-press .lp-logo{height:46px;min-width:46px}.lp-press .lp-logo img{height:38px}.lp-press .lp-logo-wide img{height:24px}.lp-press .lp-logo-tile{width:46px}.lp-press .lp-logo-tile img{height:46px;width:46px}}
+@media (max-width:860px){.lp-press{align-items:flex-start}}

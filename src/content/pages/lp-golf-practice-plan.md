@@ -7,7 +7,7 @@ raw: true
 no_cta: true
 noindex: true
 landing: true
-hero: {src: hero-week.webp, mobile: hero-week-m.webp, w: 505, h: 795, mw: 505, mh: 435, cls: is-shot, alt: "A week of golf practice sessions in the Under Par app: wedges, putting, accuracy and saving par"}
+hero: {src: hero-app.webp, small: hero-app-540.webp, mobile: hero-app-m.webp, w: 720, h: 810, mw: 400, mh: 450, alt: "The Under Par app showing a practice drill and today's plan"}
 ---
 <section class="lp-hero">
 <div class="wrap lp-grid">
@@ -16,35 +16,34 @@ hero: {src: hero-week.webp, mobile: hero-week-m.webp, w: 505, h: 795, mw: 505, m
 <h1>A golf practice plan <em>built around your game.</em></h1>
 <p class="lp-sub">Daily practice and golf fitness sessions built around your goal and your schedule, in the Under Par app. A coach when you need one, backed by the Go Low Guarantee.</p>
 <div class="lp-cta"><a class="btn" href="#survey" data-pick="monthly">Start My Plan</a><a class="lp-more" href="#sample-week">See a sample week</a></div><p class="lp-price-note">${{PRICE}}/month, or <a href="#survey" data-pick="annual">${{ANNUAL_PRICE}}/year upfront (save ${{ANNUAL_SAVE}})</a></p>
+<div class="lp-press"><span class="lp-press-label">As Featured In</span><a href="https://theleftrough.com/under-par-performance-golf-review/" rel="noopener"><span class="lp-logo lp-logo-wide"><img src="/assets/img/lp/press-left-rough.webp" alt="The Left Rough" width="300" height="64"></span><span><strong>The Left Rough</strong><small>App review</small></span></a><a href="https://www.wickedsmartgolf.com/blog/episode-28" rel="noopener"><span class="lp-logo lp-logo-tile"><img src="/assets/img/lp/press-wicked-smart-golf.webp" alt="Wicked Smart Golf" width="168" height="168"></span><span><strong>Wicked Smart Golf</strong><small>Podcast, episode 28</small></span></a><a href="https://perfectputt.substack.com/p/the-pga-tours-retirement-plan" rel="noopener"><span class="lp-logo"><img src="/assets/img/lp/press-perfect-putt.webp" alt="Perfect Putt" width="105" height="146"></span><span><strong>Perfect Putt</strong><small>Newsletter feature</small></span></a></div>
 {{LP_QUOTES}}
 </div>
 {{HERO_IMG}}
 </div>
 </section>
-<section class="lp-press"><div class="wrap"><span class="lp-press-label">As featured in</span><a href="https://theleftrough.com/under-par-performance-golf-review/" rel="noopener"><span class="lp-logo lp-logo-wide"><img src="/assets/img/lp/press-left-rough.webp" alt="The Left Rough" width="300" height="64" loading="lazy"></span><span><strong>The Left Rough</strong><small>App review</small></span></a><a href="https://www.wickedsmartgolf.com/blog/episode-28" rel="noopener"><span class="lp-logo lp-logo-tile"><img src="/assets/img/lp/press-wicked-smart-golf.webp" alt="Wicked Smart Golf" width="168" height="168" loading="lazy"></span><span><strong>Wicked Smart Golf</strong><small>Podcast, episode 28</small></span></a><a href="https://perfectputt.substack.com/p/the-pga-tours-retirement-plan" rel="noopener"><span class="lp-logo"><img src="/assets/img/lp/press-perfect-putt.webp" alt="Perfect Putt" width="105" height="146" loading="lazy"></span><span><strong>Perfect Putt</strong><small>Newsletter feature</small></span></a></div></section>
 
 <section class="band lp-sample" id="sample-week">
 <div class="wrap lp-narrow">
 <p class="kicker">Golf Practice Schedule</p>
-<h2>A sample golf practice routine: <em>four days, four jobs</em></h2>
+<h2>A sample golf practice routine: <em>three days, three jobs</em></h2>
 <p class="lede">This is what a week looks like. Yours is built around your days, your goal and the shots that cost you the most.</p>
 <div class="prose lp-wide"><table class="lp-days">
 <thead><tr><th>Day</th><th>Session</th><th>Focus</th><th>Time</th></tr></thead>
 <tbody>
-<tr><td>1</td><td><strong>The 1-Hour Session</strong></td><td>Putting, wedges and the long game</td><td>60 min</td></tr>
+<tr><td>1</td><td><strong>Stingers and the 9-Shot Drill</strong></td><td>Club head control and shot shaping</td><td>60 min</td></tr>
 <tr><td>2</td><td><strong>Landing Zone</strong></td><td>Chipping and pitching to a spot</td><td>40 min</td></tr>
 <tr><td>3</td><td><strong>Putting Speed Control</strong></td><td>Start line, contact and lag putting</td><td>50 min</td></tr>
-<tr><td>4</td><td><strong>Save-Par Short Game</strong></td><td>Up-and-downs and bunker play</td><td>84 min</td></tr>
 </tbody></table></div>
 <div class="lp-drill">
-<p class="lp-drill-tag">Inside Day 2 · 15 minutes</p>
-<h3>The Landing Zone drill</h3>
-<p>Great chippers don't aim at the hole. They aim at a landing spot and let the ball roll the rest of the way.</p>
+<p class="lp-drill-tag">Inside Day 1 · 12 minutes</p>
+<h3>The nine-shot drill</h3>
+<p>Straight, fade and draw. Low, normal and high. Call the shot, then go hit it. It's one of the most fun drills we have.</p>
 <dl>
-<div><dt>Set up</dt><dd>From a fairway lie, lay a towel 10 yards away. That's your landing zone.</dd></div>
-<div><dt>Reps</dt><dd>8 shots at 10 yards, 8 at 20 and 8 at 30. That's 24 balls.</dd></div>
-<div><dt>Target</dt><dd>Land the ball <em>on</em> the towel, not short of it and bouncing on.</dd></div>
-<div><dt>Score to beat</dt><dd>Your own. Count towel hits out of 24, log it, and beat it next week.</dd></div>
+<div><dt>Set up</dt><dd>One iron, one target. Pick your shot out loud before every swing.</dd></div>
+<div><dt>Reps</dt><dd>9 different shots, twice through. That's 18 balls.</dd></div>
+<div><dt>Target</dt><dd>The shape and height you called, not just a good strike.</dd></div>
+<div><dt>Score to beat</dt><dd>Your own. Count the shots that came off as called out of 18, log it, and beat it next time.</dd></div>
 </dl>
 </div>
 <p class="fine">In the app, your golf fitness sessions are programmed right alongside your practice week.</p>
@@ -121,7 +120,8 @@ hero: {src: hero-week.webp, mobile: hero-week-m.webp, w: 505, h: 795, mw: 505, m
 <div class="wrap">
 <p class="kicker">Player Results</p>
 <h2>Players who put in <em>the work</em></h2>
-<div class="lp-videos"><figure class="lp-vcard"><video controls playsinline preload="none" poster="/assets/img/lp/poster-38ab466d3e7a4dc097248aae99f077e5.webp"><source src="/assets/video/38ab466d3e7a4dc097248aae99f077e5.mp4" type="video/mp4"></video><figcaption><div class="lp-tstat">Broke 80 in 6 weeks</div><blockquote>“I shot a 77, first time I have broken 80.”</blockquote><strong>John M.</strong> <small>· 9 handicap</small></figcaption></figure><figure class="lp-vcard"><video controls playsinline preload="none" poster="/assets/img/lp/poster-3fb8cb20645041549e69de722020d8f2.webp"><source src="/assets/video/3fb8cb20645041549e69de722020d8f2.mp4" type="video/mp4"></video><figcaption><div class="lp-tstat">20 → 13 in 3 months</div><blockquote>“The practice is fun, it changes every few weeks and I am seeing the results on the course.”</blockquote><strong>Ian N.</strong> <small>· 13 handicap</small></figcaption></figure></div><div class="lp-tgrid"><figure class="lp-tcard"><div class="lp-tstat">4 career lows</div><div class="lp-stars-lg" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“I have shot 4 new career lows in the first 3 months of working with the Under Par programming. More importantly, I am enjoying practicing and playing again.”</blockquote><figcaption><span class="lp-avatar" aria-hidden="true">PF</span><span><strong>Paul F.</strong><small>18 handicap</small></span></figcaption></figure><figure class="lp-tcard"><div class="lp-tstat">Career-low 77</div><div class="lp-stars-lg" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Within 3 weeks of starting the Break 80 program I shot a career low 77.”</blockquote><figcaption><span class="lp-avatar" aria-hidden="true">CD</span><span><strong>Curtis D.</strong><small>6 handicap</small></span></figcaption></figure><figure class="lp-tcard"><div class="lp-tstat">Confidence up</div><div class="lp-stars-lg" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“After working through the Under Par programming for a few months the cup looks like a basketball hoop! My confidence has never been better on the course.”</blockquote><figcaption><span class="lp-avatar" aria-hidden="true">JE</span><span><strong>Jose E.</strong><small>14 handicap</small></span></figcaption></figure><figure class="lp-tcard"><div class="lp-tstat">All-around game</div><div class="lp-stars-lg" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“The structure combined with the accountability has helped me improve all areas of the game and build confidence ahead of my amateur tournament schedule.”</blockquote><figcaption><span class="lp-avatar" aria-hidden="true">MR</span><span><strong>Michael R.</strong><small>+1 handicap</small></span></figcaption></figure></div>
+<div class="lp-feats lp-why"><div><h3>It keeps you focused</h3><p>You open the app and the session is there: the drill, the reps, the target. No wandering the range wondering what to hit next.</p></div><div><h3>It keeps you honest</h3><p>Every drill gets a score. Log it, and next week you know exactly what you have to beat.</p></div><div><h3>It gets you to show up</h3><p>Practice and fitness are on your calendar every week. You just have to put in the work.</p></div></div>
+<div class="lp-videos"><figure class="lp-vcard"><video controls playsinline preload="none" poster="/assets/img/lp/poster-38ab466d3e7a4dc097248aae99f077e5.webp"><source src="/assets/video/38ab466d3e7a4dc097248aae99f077e5.mp4" type="video/mp4"></video><figcaption><div class="lp-tstat">Broke 80 in 6 weeks</div><blockquote>“You have accountability with the coach, because it's not just practicing. You're actually giving your stats to someone and they're analyzing that and helping you out.”</blockquote><strong>John M.</strong> <small>· 9 handicap</small></figcaption></figure><figure class="lp-vcard"><video controls playsinline preload="none" poster="/assets/img/lp/poster-3fb8cb20645041549e69de722020d8f2.webp"><source src="/assets/video/3fb8cb20645041549e69de722020d8f2.mp4" type="video/mp4"></video><figcaption><div class="lp-tstat">20 → 13 in 3 months</div><blockquote>“The practice is fun, it changes every few weeks and I am seeing the results on the course.”</blockquote><strong>Ian N.</strong> <small>· 13 handicap</small></figcaption></figure></div><div class="lp-tgrid"><figure class="lp-tcard"><div class="lp-tstat">4 career lows</div><div class="lp-stars-lg" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“I have shot 4 new career lows in the first 3 months of working with the Under Par programming. More importantly, I am enjoying practicing and playing again.”</blockquote><figcaption><span class="lp-avatar" aria-hidden="true">PF</span><span><strong>Paul F.</strong><small>18 handicap</small></span></figcaption></figure><figure class="lp-tcard"><div class="lp-tstat">Career-low 77</div><div class="lp-stars-lg" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Within 3 weeks of starting the Break 80 program I shot a career low 77.”</blockquote><figcaption><span class="lp-avatar" aria-hidden="true">CD</span><span><strong>Curtis D.</strong><small>6 handicap</small></span></figcaption></figure><figure class="lp-tcard"><div class="lp-tstat">Confidence up</div><div class="lp-stars-lg" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“After working through the Under Par programming for a few months the cup looks like a basketball hoop! My confidence has never been better on the course.”</blockquote><figcaption><span class="lp-avatar" aria-hidden="true">JE</span><span><strong>Jose E.</strong><small>14 handicap</small></span></figcaption></figure><figure class="lp-tcard"><div class="lp-tstat">Held accountable</div><div class="lp-stars-lg" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“The Under Par programming has helped me enjoy practicing again. The structure combined with the accountability has helped me improve all areas of the game and build confidence ahead of my amateur tournament schedule.”</blockquote><figcaption><span class="lp-avatar" aria-hidden="true">MR</span><span><strong>Michael R.</strong><small>+1 handicap</small></span></figcaption></figure></div>
 <p class="fine" style="margin-top:20px">Testimonials are from Under Par players, some of whom also worked one-on-one with an Under Par coach. Results vary with the work you put in.</p>
 <div style="margin-top:28px"><div class="lp-cta"><a class="btn" href="#survey" data-pick="monthly">Start My Plan</a></div><p class="lp-price-note">${{PRICE}}/month, or <a href="#survey" data-pick="annual">${{ANNUAL_PRICE}}/year upfront (save ${{ANNUAL_SAVE}})</a></p></div>
 </div>
@@ -181,8 +181,8 @@ hero: {src: hero-week.webp, mobile: hero-week-m.webp, w: 505, h: 795, mw: 505, m
 <div class="wrap lp-pdf">
 <div>
 <p class="kicker">Not Ready Yet?</p>
-<h2>Take the four-day plan <em>to the range, free</em></h2>
-<p class="lede">Get the sample week as a printable PDF: four scored sessions for full swing, wedges, short game and putting.</p>
+<h2>Take four free sessions <em>to the range</em></h2>
+<p class="lede">A printable PDF with four scored sessions: full swing, wedges, short game and putting.</p>
 </div>
 <div class="form-wrap">
 <form class="up-form up-lead" data-hook="{{PDF_HOOK}}" data-done="pdf-done" novalidate>

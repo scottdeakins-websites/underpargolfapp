@@ -424,7 +424,8 @@ def buy_button(plan, ghost=False, label=None, cls=""):
 
 LP_QUOTES = [("20 → 13", "The practice is fun, it changes every few weeks and I'm seeing the results on the course.", "Ian N."),
              ("4 career lows", "I have shot 4 new career lows in the first 3 months of working with the Under Par programming.", "Paul F."),
-             ("Career-low 77", "Within 3 weeks of starting the Break 80 program I shot a career low 77.", "Curtis D.")]
+             ("Held accountable", "The structure combined with the accountability has helped me improve all areas of the game.", "Michael R."),
+             ("First time breaking 80", "It's putting pressure on you during practice sessions, which then you can take to the course.", "John M.")]
 
 
 def lp_quotes():

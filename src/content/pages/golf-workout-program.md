@@ -19,6 +19,12 @@ Distance and consistency are built in the gym as much as on the range. Stronger 
 
 This is a four-week program: **three 45-minute sessions a week**, 12 sessions in total. It works in a gym or at home. Do every session, write down your weights, and add a little each week. That's the whole secret: the work pays off when you keep showing up.
 
+<div class="press press-left" markdown="0"><span>As Featured In</span>
+<a href="https://theleftrough.com/under-par-performance-golf-review/">The Left Rough</a>
+<a href="https://www.wickedsmartgolf.com/blog/episode-28">Wicked Smart Golf</a>
+<a href="https://perfectputt.substack.com/p/the-pga-tours-retirement-plan">Perfect Putt</a>
+</div>
+
 <p><button class="btn btn-ghost" type="button" onclick="window.print()">Print this plan</button></p>
 
 *Check with a doctor or physical therapist before starting a new strength program, especially if you have an injury or back pain.*
