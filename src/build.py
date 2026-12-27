@@ -22,6 +22,7 @@ MONTHLY_URL = "/pages/join-the-under-par-team-standard-monthly"
 ANNUAL_URL = "/pages/join-the-under-par-team-standard-annually"
 PRICE = 49
 ANNUAL_PRICE = 490
+ANNUAL_SAVE = PRICE * 12 - ANNUAL_PRICE  # never word this as "2 months free": a buyer took it for a trial
 FULL_PRICE = 199
 WAITLIST = "/pages/wait-list"
 JOIN = "/pages/join-today"
@@ -297,7 +298,7 @@ SERVICE = {"@type": "Service", "name": "Under Par golf practice and fitness plan
                 "description": "Practice and golf fitness plans in the Under Par app, coach access as needed and the Go Low Guarantee, billed monthly"},
                {"@type": "Offer", "name": "App Plan, annual", "price": str(ANNUAL_PRICE), "priceCurrency": "USD",
                 "url": SITE + JOIN, "availability": "https://schema.org/InStock",
-                "description": "The App Plan billed yearly: 2 months free"}]}
+                "description": "The App Plan, one payment of $490 for 12 months, charged at sign-up"}]}
 
 
 def crumbs(trail):
@@ -328,14 +329,14 @@ def signup_form(plan, mode="checkout"):
     """mode: "checkout" = survey, then Stripe (plan fixed); "choose" = survey with a plan picker, then Stripe
     (landing pages); "welcome" = survey after payment (no Stripe step, carries session_id)."""
     checkout = STRIPE_ANNUAL if plan == "annual" else STRIPE_MONTHLY
-    price = f"${ANNUAL_PRICE} a year" if plan == "annual" else f"${PRICE} a month"
+    price = f"${ANNUAL_PRICE} for 12 months, charged in full today," if plan == "annual" else f"${PRICE} a month"
     if mode == "welcome":
         last_hint = '<input type="hidden" name="session_id" value=""><p class="hint">This sets up your practice and fitness plans in the app. Use the email you want to log in to the app with.</p>'
         submit = "Finish Setup"
     elif mode == "choose":
         last_hint = (f'<fieldset class="plan-choice"><legend>Your plan</legend>'
                      f'<label><input type="radio" name="plan_choice" value="monthly" checked><span><strong>${PRICE}/month</strong> · cancel anytime</span></label>'
-                     f'<label><input type="radio" name="plan_choice" value="annual"><span><strong>${ANNUAL_PRICE}/year</strong> · 2 months free</span></label></fieldset>'
+                     f'<label><input type="radio" name="plan_choice" value="annual"><span><strong>${ANNUAL_PRICE}/year</strong> · one payment today for 12 months (save ${ANNUAL_SAVE}). Not a free trial.</span></label></fieldset>'
                      '<p class="hint">Next you\'ll pay on Stripe\'s secure checkout. Your answers set up your practice and fitness plans in the app.</p>')
         submit = "Continue to Secure Payment"
     else:
@@ -393,7 +394,7 @@ def waitlist_form():
 def buy_button(plan, ghost=False, label=None, cls=""):
     """A buy button that goes straight to Stripe. forms.js adds client_reference_id and fires begin_checkout."""
     url = STRIPE_ANNUAL if plan == "annual" else STRIPE_MONTHLY
-    label = label or (f"Or pay ${ANNUAL_PRICE}/year (2 months free)" if plan == "annual" else f"Join for ${PRICE}/mo")
+    label = label or (f"Or pay ${ANNUAL_PRICE}/year upfront (save ${ANNUAL_SAVE})" if plan == "annual" else f"Join for ${PRICE}/mo")
     classes = " ".join(c for c in ["btn", "buy-btn", "btn-ghost" if ghost else "", cls] if c)
     return f'<a class="{classes}" href="{url}" data-buy="{plan}" rel="nofollow">{label}</a>'
 
@@ -416,7 +417,7 @@ def sticky_buy():
 def render(text):
     return (text.replace("{{JOIN}}", JOIN).replace("{{PRICE}}", str(PRICE))
             .replace("{{SIGNUP_URL}}", SIGNUP_URL).replace("{{MONTHLY_URL}}", MONTHLY_URL)
-            .replace("{{ANNUAL_URL}}", ANNUAL_URL).replace("{{ANNUAL_PRICE}}", str(ANNUAL_PRICE))
+            .replace("{{ANNUAL_URL}}", ANNUAL_URL).replace("{{ANNUAL_PRICE}}", str(ANNUAL_PRICE)).replace("{{ANNUAL_SAVE}}", str(ANNUAL_SAVE))
             .replace("{{FULL_PRICE}}", str(FULL_PRICE)).replace("{{WAITLIST}}", WAITLIST)
             .replace("{{FULL_ACCESS}}", FULL_NOTE).replace("{{CDN}}", SHOP).replace("{{ART}}", ART).replace("{{SIGNUP_HOOK}}", SIGNUP_HOOK).replace("{{WAITLIST_HOOK}}", WAITLIST_HOOK).replace("{{STRIPE_MONTHLY}}", STRIPE_MONTHLY).replace("{{STRIPE_ANNUAL}}", STRIPE_ANNUAL)
             .replace("{{SIGNUP_FORM_MONTHLY}}", signup_form("monthly")).replace("{{SIGNUP_FORM_ANNUAL}}", signup_form("annual"))

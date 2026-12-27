@@ -8,7 +8,7 @@ no_cta: true
 ---
 <section class="hero" style="padding-bottom:32px">
 <div class="wrap" style="text-align:center">
-<span class="pill-tag">App Plan · Annual · $490 a year</span>
+<span class="pill-tag">App Plan · Annual · $490 billed upfront for 12 months</span>
 <h1>Complete the player survey <em>to get started</em></h1>
 <p class="lede" style="margin:20px auto 0">Tell us about your game. Your answers help set up your practice and fitness plans in the Under Par app. The App Plan includes a coach when you need one and the Go Low Guarantee.</p>
 </div>

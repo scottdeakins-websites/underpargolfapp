@@ -23,7 +23,7 @@ featured:
 <a class="btn btn-ghost" href="/pages/sample-practice-plan">See a Sample Plan</a>
 </div>
 <div class="stats">
-<div><div class="n">${{PRICE}}</div><div class="l">a month, or ${{ANNUAL_PRICE}}/yr<br>with 2 months free</div></div>
+<div><div class="n">${{PRICE}}</div><div class="l">a month, or ${{ANNUAL_PRICE}}/yr<br>billed upfront (save ${{ANNUAL_SAVE}})</div></div>
 <div><div class="n">1–7</div><div class="l">practice days a week,<br>built around your schedule</div></div>
 <div><div class="n">4–6</div><div class="l">golf workouts a week<br>with demo videos</div></div>
 </div>
@@ -114,7 +114,7 @@ featured:
 <div class="featured">
 <div class="plan-head"><span class="badge">AVAILABLE NOW</span><h3>App Plan</h3></div>
 <div class="price">${{PRICE}}<small> / month</small></div>
-<p class="plan-sub">or ${{ANNUAL_PRICE}}/year (2 months free)</p>
+<p class="plan-sub">or ${{ANNUAL_PRICE}}/year billed upfront (save ${{ANNUAL_SAVE}})</p>
 <ul class="checklist">
 <li>Weekly practice plans</li>
 <li>Golf fitness plan</li>
