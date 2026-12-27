@@ -40,8 +40,26 @@
       items: [{ item_id: "app-" + plan, item_name: "App Plan (" + plan + ")", price: v, quantity: 1 }] });
   }
   function checkoutUrl(base, ref, email) {
-    return base + "?" + (email ? "prefilled_email=" + encodeURIComponent(email) + "&" : "") +
+    var url = base + "?" + (email ? "prefilled_email=" + encodeURIComponent(email) + "&" : "") +
       "client_reference_id=" + encodeURIComponent(ref);
+    // Stripe accepts utm_* with letters, numbers, dashes and underscores only (150 characters). It has no gclid
+    // parameter: gclid goes to Zapier with the survey, joined to the payment by ref.
+    var last = attribution().last;
+    ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content"].forEach(function (k) {
+      var v = String(last[k] || "").replace(/[^A-Za-z0-9_-]+/g, "_").slice(0, 150);
+      if (v) url += "&" + k + "=" + v;
+    });
+    return url;
+  }
+  function attribution() { return window.upAttribution ? window.upAttribution() : { last: {}, first: {} }; }
+  // Adds the campaign fields (last touch, and first touch as first_*) to what is sent to Zapier.
+  function addAttribution(data) {
+    var a = attribution();
+    ["utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content", "gclid", "gbraid", "wbraid", "landing_page", "referrer"].forEach(function (k) {
+      data[k] = a.last[k] || "";
+      data["first_" + k] = a.first[k] || "";
+    });
+    return data;
   }
 
   // "Start" buttons on landing pages: jump to the survey with monthly or annual already picked
@@ -136,7 +154,7 @@
       var finished = false;
       var finish = function () { if (finished) return; finished = true; clearTimeout(t); go(); };
       var t = setTimeout(finish, 2500);
-      sendBeaconOrFetch(form.dataset.hook, data).then(finish);
+      sendBeaconOrFetch(form.dataset.hook, addAttribution(data)).then(finish);
     });
     show(0, false);
   });
@@ -165,6 +183,25 @@
       var once = function () { if (!shown) { shown = true; done(); } };
       setTimeout(once, 2500);
       sendBeaconOrFetch(form.dataset.hook, data).then(once);
+    });
+  });
+
+  // Free practice plan PDF: email to Zapier (Mailchimp tag), then the download link
+  document.querySelectorAll("form.up-lead").forEach(function (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var email = form.querySelector('[name="email"]');
+      if (!email.checkValidity()) { showError(form, email.dataset.msg); email.focus(); return; }
+      var data = collect(form);
+      if (data.hp_field_x) return;
+      delete data.hp_field_x;
+      data.page = location.pathname;
+      showError(form, "");
+      form.querySelector(".submit").disabled = true;
+      if (window.upTrack) upTrack("generate_lead", { form: "practice_plan_pdf", page_path: location.pathname });
+      sendBeaconOrFetch(form.dataset.hook, addAttribution(data));
+      form.hidden = true;
+      document.getElementById(form.dataset.done).hidden = false;
     });
   });
 

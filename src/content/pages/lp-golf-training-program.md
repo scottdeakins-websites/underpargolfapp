@@ -6,6 +6,8 @@ description: "A golf training program in the Under Par app: golf-specific workou
 raw: true
 no_cta: true
 noindex: true
+landing: true
+hero: {src: hero-training-720.webp, small: hero-training-540.webp, mobile: hero-training-m.webp, w: 720, h: 720, mw: 640, mh: 412, cls: is-photo, alt: "Golfer training with a resistance band for rotational power"}
 ---
 <section class="lp-hero">
 <div class="wrap lp-grid">
@@ -13,13 +15,44 @@ noindex: true
 <span class="pill-tag">Golf Training Program</span>
 <h1>Golf training that builds <em>speed, power and a healthier swing.</em></h1>
 <p class="lp-sub">Golf-specific strength, speed and mobility workouts programmed for you every week, with a practice plan alongside so the gym work shows up on the course.</p>
-<div class="lp-cta"><a class="btn" href="#survey" data-pick="monthly">Start My Plan</a></div><p class="lp-price-note">${{PRICE}}/month, or <a href="#survey" data-pick="annual">${{ANNUAL_PRICE}}/year billed upfront (save ${{ANNUAL_SAVE}})</a></p>
+<div class="lp-cta"><a class="btn" href="#survey" data-pick="monthly">Start My Plan</a><a class="lp-more" href="#sample-week">See a sample week</a></div><p class="lp-price-note">${{PRICE}}/month, or <a href="#survey" data-pick="annual">${{ANNUAL_PRICE}}/year upfront (save ${{ANNUAL_SAVE}})</a></p>
 {{LP_QUOTES}}
 </div>
-<div class="lp-hero-img is-photo"><img src="/assets/img/lp/hero-training.webp" alt="Golfer training with a resistance band for rotational power" width="720" height="720" fetchpriority="high"></div>
+{{HERO_IMG}}
 </div>
 </section>
-<section class="lp-press"><div class="wrap"><span class="lp-press-label">As featured in</span><a href="https://theleftrough.com/under-par-performance-golf-review/" rel="noopener"><span class="lp-logo lp-logo-wide"><img src="/assets/img/lp/press-left-rough.webp" alt="The Left Rough" width="480" height="102" loading="lazy"></span><span><strong>The Left Rough</strong><small>App review</small></span></a><a href="https://www.wickedsmartgolf.com/blog/episode-28" rel="noopener"><span class="lp-logo lp-logo-tile"><img src="/assets/img/lp/press-wicked-smart-golf.webp" alt="Wicked Smart Golf" width="168" height="168" loading="lazy"></span><span><strong>Wicked Smart Golf</strong><small>Podcast, episode 28</small></span></a><a href="https://perfectputt.substack.com/p/the-pga-tours-retirement-plan" rel="noopener"><span class="lp-logo"><img src="/assets/img/lp/press-perfect-putt.webp" alt="Perfect Putt" width="105" height="146" loading="lazy"></span><span><strong>Perfect Putt</strong><small>Newsletter feature</small></span></a></div></section>
+<section class="lp-press"><div class="wrap"><span class="lp-press-label">As featured in</span><a href="https://theleftrough.com/under-par-performance-golf-review/" rel="noopener"><span class="lp-logo lp-logo-wide"><img src="/assets/img/lp/press-left-rough.webp" alt="The Left Rough" width="300" height="64" loading="lazy"></span><span><strong>The Left Rough</strong><small>App review</small></span></a><a href="https://www.wickedsmartgolf.com/blog/episode-28" rel="noopener"><span class="lp-logo lp-logo-tile"><img src="/assets/img/lp/press-wicked-smart-golf.webp" alt="Wicked Smart Golf" width="168" height="168" loading="lazy"></span><span><strong>Wicked Smart Golf</strong><small>Podcast, episode 28</small></span></a><a href="https://perfectputt.substack.com/p/the-pga-tours-retirement-plan" rel="noopener"><span class="lp-logo"><img src="/assets/img/lp/press-perfect-putt.webp" alt="Perfect Putt" width="105" height="146" loading="lazy"></span><span><strong>Perfect Putt</strong><small>Newsletter feature</small></span></a></div></section>
+
+<section class="band lp-sample" id="sample-week">
+<div class="wrap lp-narrow">
+<p class="kicker">Golf Training Plan</p>
+<h2>Sample golf workout plan: <em>one training week</em></h2>
+<p class="lede">A sample of the kind of work the app programs for you each month. In the app you can train 4–6 days a week, with your practice plan alongside.</p>
+<div class="prose lp-wide"><table class="lp-days">
+<thead><tr><th>Day</th><th>Session</th><th>Focus</th><th>Time</th></tr></thead>
+<tbody>
+<tr><td>Mon</td><td><strong>Session A</strong></td><td>Lower-body strength and core</td><td>45 min</td></tr>
+<tr><td>Wed</td><td><strong>Session B</strong></td><td>Upper-body strength and rotation</td><td>45 min</td></tr>
+<tr><td>Fri</td><td><strong>Session C</strong></td><td>Speed, power and mobility</td><td>40 min</td></tr>
+</tbody></table></div>
+<div class="lp-drill">
+<p class="lp-drill-tag">Inside Monday · 45 minutes</p>
+<h3>Session A: golf strength training for legs and core</h3>
+<p>Your glutes and legs are your main power source. The core work keeps your spine angle steady as you rotate.</p>
+<div class="prose lp-wide"><table class="lp-lifts">
+<thead><tr><th>Exercise</th><th>Sets × reps</th><th>Home option</th></tr></thead>
+<tbody>
+<tr><td><strong>Goblet squat</strong></td><td>3 × 8</td><td>Dumbbell or kettlebell</td></tr>
+<tr><td><strong>Romanian deadlift</strong></td><td>3 × 8</td><td>Two dumbbells</td></tr>
+<tr><td><strong>Rear-foot elevated split squat</strong></td><td>3 × 6 each leg</td><td>Back foot on a couch</td></tr>
+<tr><td><strong>Glute bridge</strong></td><td>3 × 12</td><td>Bodyweight, or a dumbbell on the hips</td></tr>
+<tr><td><strong>Dead bug</strong></td><td>3 × 8 each side</td><td>Same</td></tr>
+<tr><td><strong>Side plank</strong></td><td>3 × 25 s each side</td><td>Same</td></tr>
+</tbody></table></div>
+</div>
+<p class="lp-next">Not ready to join? <a href="/pages/golf-workout-program">See the full free 4-week program</a></p>
+</div>
+</section>
 
 <section class="band band-surface">
 <div class="wrap lp-narrow">
@@ -60,7 +93,7 @@ noindex: true
 <div class="lp-plan-card"><img src="/assets/img/lp/app-golf-workouts.webp" alt="Golf strength and conditioning program in the app" loading="lazy" width="400" height="476"><div><h3>Your Fitness Plan</h3><p>Golf-specific workouts 4–6 days a week, 30–75 minutes, for speed, rotation and a healthier swing. Demo videos for every exercise and personal bests you can track.</p></div></div>
 </div>
 <div class="lp-feats"><div><h3>Golf-specific workouts</h3><p>4–6 days a week, 30–75 minutes, built for rotation, speed and durability.</p></div><div><h3>Demo videos for every exercise</h3><p>Know exactly how to do each lift, with home options when you can't get to a gym.</p></div><div><h3>Structured progression</h3><p>Percentage-based strength work in monthly cycles, plus benchmarks and fitness challenges.</p></div><div><h3>Warm-ups and mobility</h3><p>Guided warm-ups and mobility work to keep your back and hips happy.</p></div><div><h3>On-demand library</h3><p>Extra practice sessions, strength, warm-ups, mobility and playing games whenever you have more time.</p></div><div><h3>A coach when you need one</h3><p>Questions about a workout or your plan? Message an Under Par coach from the app.</p></div></div>
-<div style="margin-top:36px"><div class="lp-cta"><a class="btn" href="#survey" data-pick="monthly">Start My Plan</a></div><p class="lp-price-note">${{PRICE}}/month, or <a href="#survey" data-pick="annual">${{ANNUAL_PRICE}}/year billed upfront (save ${{ANNUAL_SAVE}})</a></p></div>
+<div style="margin-top:36px"><div class="lp-cta"><a class="btn" href="#survey" data-pick="monthly">Start My Plan</a></div><p class="lp-price-note">${{PRICE}}/month, or <a href="#survey" data-pick="annual">${{ANNUAL_PRICE}}/year upfront (save ${{ANNUAL_SAVE}})</a></p></div>
 </div>
 </section>
 
@@ -93,7 +126,7 @@ noindex: true
 <h2>Players who put in <em>the work</em></h2>
 <div class="lp-videos"><figure class="lp-vcard"><video controls playsinline preload="none" poster="/assets/img/lp/poster-38ab466d3e7a4dc097248aae99f077e5.webp"><source src="/assets/video/38ab466d3e7a4dc097248aae99f077e5.mp4" type="video/mp4"></video><figcaption><div class="lp-tstat">Broke 80 in 6 weeks</div><blockquote>“I shot a 77, first time I have broken 80.”</blockquote><strong>John M.</strong> <small>· 9 handicap</small></figcaption></figure><figure class="lp-vcard"><video controls playsinline preload="none" poster="/assets/img/lp/poster-3fb8cb20645041549e69de722020d8f2.webp"><source src="/assets/video/3fb8cb20645041549e69de722020d8f2.mp4" type="video/mp4"></video><figcaption><div class="lp-tstat">20 → 13 in 3 months</div><blockquote>“The practice is fun, it changes every few weeks and I am seeing the results on the course.”</blockquote><strong>Ian N.</strong> <small>· 13 handicap</small></figcaption></figure></div><div class="lp-tgrid"><figure class="lp-tcard"><div class="lp-tstat">4 career lows</div><div class="lp-stars-lg" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“I have shot 4 new career lows in the first 3 months of working with the Under Par programming. More importantly, I am enjoying practicing and playing again.”</blockquote><figcaption><span class="lp-avatar" aria-hidden="true">PF</span><span><strong>Paul F.</strong><small>18 handicap</small></span></figcaption></figure><figure class="lp-tcard"><div class="lp-tstat">Career-low 77</div><div class="lp-stars-lg" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Within 3 weeks of starting the Break 80 program I shot a career low 77.”</blockquote><figcaption><span class="lp-avatar" aria-hidden="true">CD</span><span><strong>Curtis D.</strong><small>6 handicap</small></span></figcaption></figure><figure class="lp-tcard"><div class="lp-tstat">Confidence up</div><div class="lp-stars-lg" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“After working through the Under Par programming for a few months the cup looks like a basketball hoop! My confidence has never been better on the course.”</blockquote><figcaption><span class="lp-avatar" aria-hidden="true">JE</span><span><strong>Jose E.</strong><small>14 handicap</small></span></figcaption></figure><figure class="lp-tcard"><div class="lp-tstat">All-around game</div><div class="lp-stars-lg" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“The structure combined with the accountability has helped me improve all areas of the game and build confidence ahead of my amateur tournament schedule.”</blockquote><figcaption><span class="lp-avatar" aria-hidden="true">MR</span><span><strong>Michael R.</strong><small>+1 handicap</small></span></figcaption></figure></div>
 <p class="fine" style="margin-top:20px">Testimonials are from Under Par players, some of whom also worked one-on-one with an Under Par coach. Results vary with the work you put in.</p>
-<div style="margin-top:28px"><div class="lp-cta"><a class="btn" href="#survey" data-pick="monthly">Start My Plan</a></div><p class="lp-price-note">${{PRICE}}/month, or <a href="#survey" data-pick="annual">${{ANNUAL_PRICE}}/year billed upfront (save ${{ANNUAL_SAVE}})</a></p></div>
+<div style="margin-top:28px"><div class="lp-cta"><a class="btn" href="#survey" data-pick="monthly">Start My Plan</a></div><p class="lp-price-note">${{PRICE}}/month, or <a href="#survey" data-pick="annual">${{ANNUAL_PRICE}}/year upfront (save ${{ANNUAL_SAVE}})</a></p></div>
 </div>
 </section>
 
@@ -121,7 +154,7 @@ noindex: true
 <p class="kicker">The Go Low Guarantee</p>
 <h2>Two strokes in six months, <em>or the next six are free.</em></h2>
 <p style="color:var(--text-2)">Here's the deal. Do the work for six months. If you haven't cut at least two strokes off your handicap, your next six months of the App Plan are on us. You're putting in the reps, so we're putting our money where our mouth is.</p>
-<div class="lp-cta"><a class="btn" href="#survey" data-pick="monthly">Start My Plan</a></div><p class="lp-price-note">${{PRICE}}/month, or <a href="#survey" data-pick="annual">${{ANNUAL_PRICE}}/year billed upfront (save ${{ANNUAL_SAVE}})</a></p>
+<div class="lp-cta"><a class="btn" href="#survey" data-pick="monthly">Start My Plan</a></div><p class="lp-price-note">${{PRICE}}/month, or <a href="#survey" data-pick="annual">${{ANNUAL_PRICE}}/year upfront (save ${{ANNUAL_SAVE}})</a></p>
 </div>
 </div>
 </section>

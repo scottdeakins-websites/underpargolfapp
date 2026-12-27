@@ -1,4 +1,8 @@
 /* Under Par Performance Golf — dark + lime theme (first redesign), with original logo, video and photos */
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/barlow-condensed-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/barlow-condensed-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:800;font-display:swap;src:url(/assets/fonts/barlow-condensed-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/inter-latin-wght-normal.woff2) format('woff2')}
 :root{
   --bg:#0C110E; --surface:#151C17; --surface-2:#1B241E; --line:#26302A; --line-2:#3A4840;
   --text:#F2F4EF; --text-2:#C9D0CB; --muted:#A3ADA6; --lime:#C6F432; --lime-2:#DDFB7A;
@@ -490,11 +494,11 @@ html{scroll-behavior:smooth}
 @media (max-width:1000px){.lp-tgrid{grid-template-columns:1fr 1fr}}
 @media (max-width:860px){
   .lp-sub{order:3;font-size:16px;margin-bottom:12px}
-  .lp-hero-img{order:4;margin:0 0 14px}
+  .lp-hero-img{order:6;margin:4px 0 16px}
   .lp-hero-img img{max-height:250px;width:auto;margin:0 auto}
   .lp-hero-img.is-photo img{width:100%;max-height:220px;object-fit:cover}
-  .lp-copy .lp-cta{order:5}
-  .lp-copy .lp-price-note{order:6;text-align:center;margin-bottom:12px}
+  .lp-copy .lp-cta{order:4}
+  .lp-copy .lp-price-note{order:5;text-align:center;margin-bottom:12px}
   .lp-quotes{order:7}
   .lp-press .wrap{justify-content:flex-start;gap:14px 24px}
   .lp-letter{grid-template-columns:1fr;gap:24px;text-align:left}
@@ -515,3 +519,43 @@ html{scroll-behavior:smooth}
 .lp-logo-round{padding:0;border-radius:50%;width:56px}.lp-logo-round img{height:56px;width:56px;object-fit:cover}
 .lp-vcard video{background:#000;aspect-ratio:1/1;width:100%;object-fit:cover;object-position:center 20%}
 .lp-logo-tile{padding:0;width:56px}.lp-logo-tile img{height:56px;width:56px}
+
+/* Landing pages: sample week, drill card, coach chat, free PDF */
+#sample-week,#coach-example,#free-plan{scroll-margin-top:70px}
+.lp-more{color:var(--text);font-weight:600;padding:8px 4px}
+.lp-hero-img.is-shot img{max-width:440px;border-radius:24px;border:6px solid var(--line-2);display:block}
+.prose.lp-wide{max-width:none}
+.lp-sample h2{margin-bottom:.35em}
+.lp-days td:last-child,.lp-lifts td:nth-child(2){white-space:nowrap}
+.lp-drill{margin-top:28px;border:1px solid var(--line-2);border-left:4px solid var(--lime);border-radius:18px;padding:24px 26px;background:var(--surface)}
+.band-surface .lp-drill{background:var(--bg)}
+.lp-drill h3{font-size:30px}
+.lp-drill p{color:var(--text-2)}
+.lp-drill .lp-drill-tag{margin:0 0 10px;font:700 12px/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--lime)}
+.lp-drill dl{margin:18px 0 0;display:grid;gap:12px}
+.lp-drill dl div{display:grid;grid-template-columns:130px 1fr;gap:16px;border-top:1px solid var(--line);padding-top:12px}
+.lp-drill dt{font-weight:700;color:var(--text)}
+.lp-drill dd{margin:0;color:var(--text-2)}
+.lp-drill .prose table{margin-bottom:0;background:var(--bg)}
+.lp-next{margin:24px 0 0;color:var(--text-2)}
+.lp-chat-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.lp-chat{margin:0;display:flex;flex-direction:column;gap:12px;background:var(--surface);border:1px solid var(--line-2);border-radius:24px;padding:22px}
+.lp-chat figcaption{font-size:13px;color:var(--muted);text-align:center}
+.lp-chat p{margin:0;max-width:86%;padding:12px 16px;border-radius:18px;font-size:16px;line-height:1.5}
+.lp-chat .me{align-self:flex-end;background:var(--lime);color:#0C110E;border-bottom-right-radius:4px}
+.lp-chat .coach{align-self:flex-start;display:block;background:var(--surface-2);border:1px solid var(--line-2);color:var(--text);border-bottom-left-radius:4px}
+.lp-chat-who{display:block;font-weight:700;font-size:13px}
+.lp-pdf{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.lp-pdf .btn{width:100%;text-align:center}
+.up-form .lp-consent{margin:14px 0 0;font-size:14px}
+@media (max-width:860px){
+  .lp-more{flex:1 1 100%;text-align:center;padding:4px}
+  .lp-hero-img.is-shot img{width:100%;max-width:100%;max-height:none;border-width:4px}
+  .lp-chat-grid,.lp-pdf{grid-template-columns:1fr;gap:28px}
+  .lp-drill{padding:20px 18px}
+  .lp-drill dl div{grid-template-columns:1fr;gap:2px}
+  .lp-wide table{font-size:15px}
+  .lp-wide th,.lp-wide td{padding:10px 8px}
+  .lp-lifts td:nth-child(2){white-space:normal}
+  .lp-wide .lp-lifts{font-size:14px}
+}

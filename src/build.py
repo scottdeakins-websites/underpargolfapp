@@ -5,7 +5,7 @@ Run:  python3 src/build.py
 Content lives in src/content (Markdown with YAML front matter).
 To change where every "Start" button goes, edit SIGNUP_URL below.
 """
-import datetime, html, json, pathlib, re, shutil
+import datetime, hashlib, html, json, pathlib, re, shutil
 import markdown, yaml
 
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -15,6 +15,7 @@ SITE = "https://underpargolfapp.com"
 # ---- Sign-up link (placeholder until the Mighty Forms sign-up page URL is ready) ----
 SIGNUP_URL = "/pages/join-the-under-par-team-standard-monthly"
 SIGNUP_HOOK = "https://hooks.zapier.com/hooks/catch/14135922/GR2gIjxFGDGVsGBn/"
+PDF_HOOK = "https://hooks.zapier.com/hooks/catch/14135922/PzyL7RNFUaAvTMd/"
 WAITLIST_HOOK = "https://hooks.zapier.com/hooks/catch/14135922/kTnxdywUZHkrCRNx/"
 STRIPE_MONTHLY = "https://buy.stripe.com/fZudR8dti6jKfDRcb96Na1j"
 STRIPE_ANNUAL = "https://buy.stripe.com/fZu4gyblabE477lejh6Na1k"
@@ -26,7 +27,6 @@ ANNUAL_SAVE = PRICE * 12 - ANNUAL_PRICE  # never word this as "2 months free": a
 FULL_PRICE = 199
 WAITLIST = "/pages/wait-list"
 JOIN = "/pages/join-today"
-FONTS = "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
 
 CATEGORIES = {
     "the-blog": ("Practice", "Practice sessions and plans you can take straight to the range."),
@@ -51,7 +51,7 @@ def og_url(img):
     """Absolute JPG share-image URL (social sites handle JPG best)."""
     stem = img.rsplit("/", 1)[-1].rsplit(".", 1)[0]
     return f"{SITE}/assets/og/{stem}.jpg"
-LOGO_IMG = (f'<img class="logo" src="{SHOP}Under_Par_Golf_-_Full_Logo.webp" '
+LOGO_IMG = (f'<img class="logo" src="{SHOP}logo-360.webp" '
             'alt="Under Par Performance Golf" width="180" height="46">')
 
 # Every old Shopify blog URL (68). Ones not migrated yet redirect to their category hub.
@@ -129,6 +129,28 @@ LOGO = ('<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><cir
         'stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg>')
 
 
+def asset(name):
+    """CSS/JS URL with a content fingerprint, so browsers can cache it for a year and still get every change."""
+    return f"/assets/{name}?v={hashlib.sha256((ROOT / 'assets' / name).read_bytes()).hexdigest()[:10]}"
+
+
+def hero_img(h):
+    """Landing page hero: a small crop on phones, full image on desktop."""
+    d = "/assets/img/lp/"
+    srcset = f'{d}{h["small"]} 540w, {d}{h["src"]} {h["w"]}w' if h.get("small") else f'{d}{h["src"]} {h["w"]}w'
+    return (f'<div class="lp-hero-img {h.get("cls", "")}"><picture>'
+            f'<source media="(max-width:860px)" srcset="{d}{h["mobile"]}" width="{h["mw"]}" height="{h["mh"]}">'
+            f'<img src="{d}{h["src"]}" srcset="{srcset}" sizes="{min(h["w"], 540)}px" alt="{esc(h["alt"])}" '
+            f'width="{h["w"]}" height="{h["h"]}" fetchpriority="high"></picture></div>')
+
+
+def hero_preload(h):
+    d = "/assets/img/lp/"
+    srcset = f'{d}{h["small"]} 540w, {d}{h["src"]} {h["w"]}w' if h.get("small") else f'{d}{h["src"]} {h["w"]}w'
+    return (f'<link rel="preload" as="image" fetchpriority="high" media="(max-width:860px)" href="{d}{h["mobile"]}">\n'
+            f'<link rel="preload" as="image" fetchpriority="high" media="(min-width:860.02px)" href="{d}{h["src"]}" imagesrcset="{srcset}" imagesizes="{min(h["w"], 540)}px">\n')
+
+
 def esc(s):
     return html.escape(str(s), quote=True)
 
@@ -145,7 +167,7 @@ def load(folder):
     return items
 
 
-def head(title, desc, path, schema, og_type="website", image=None):
+def head(title, desc, path, schema, og_type="website", image=None, hero=None):
     url = SITE + (path if path == "/" else path)
     return f"""<!doctype html>
 <html lang="en">
@@ -168,12 +190,10 @@ def head(title, desc, path, schema, og_type="website", image=None):
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="manifest" href="/assets/site.webmanifest">
 <meta name="theme-color" content="#0C110E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="{FONTS}" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="{FONTS}"></noscript>
-<link rel="stylesheet" href="/assets/style.css">
-<script src="/assets/analytics.js"></script>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin-wght-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/barlow-condensed-latin-800-normal.woff2" crossorigin>
+{hero_preload(hero) if hero else ""}<link rel="stylesheet" href="{asset("style.css")}">
+<script src="{asset("analytics.js")}" defer></script>
 <script type="application/ld+json">{json.dumps(schema)}</script>
 </head>
 <body>
@@ -181,17 +201,20 @@ def head(title, desc, path, schema, og_type="website", image=None):
 """
 
 
-def header(path):
+def header(path, landing=False):
     cur = ' aria-current="page"'
     links = "".join(f'<a href="{h}"{cur if path.startswith(h) else ""}>{t}</a>' for t, h in NAV)
+    # Landing pages keep visitors in one flow: "Join Today" goes to the survey on the page.
+    join = '<a class="btn nav-cta" href="#survey" data-pick="monthly">Join Today</a>' if landing else f'<a class="btn nav-cta" href="{JOIN}">Join Today</a>'
     return f"""<header class="site-head">
 <div class="wrap head-row">
 <a class="brand" href="/">{LOGO_IMG}</a>
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open Menu"><span></span><span></span><span></span></button>
-<nav class="nav" id="site-nav" aria-label="Main">{links}<a class="btn nav-cta" href="{JOIN}">Join Today</a></nav>
+<nav class="nav" id="site-nav" aria-label="Main">{links}{join}</nav>
 </div>
 <script>
 (function(){{var b=document.querySelector('.menu-btn'),n=document.getElementById('site-nav');
+n.addEventListener('click',function(e){{if(e.target.closest('a[href^="#"]')&&n.classList.contains('open'))b.click();}});
 b.addEventListener('click',function(){{var o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!o));b.setAttribute('aria-label',o?'Open Menu':'Close Menu');n.classList.toggle('open',!o);document.body.classList.toggle('menu-open',!o);}});}})();
 </script>
 </header>
@@ -371,7 +394,7 @@ def signup_form(plan, mode="checkout"):
 <p class="form-error" role="alert" hidden></p>
 <div class="form-nav"><button type="button" class="btn btn-ghost back" hidden>Back</button><button type="button" class="btn next">Next</button><button type="submit" class="btn submit" hidden>{submit}</button></div>
 </form>
-<script src="/assets/forms.js" defer></script>"""
+<script src="{asset("forms.js")}" defer></script>"""
 
 
 def waitlist_form():
@@ -388,7 +411,7 @@ def waitlist_form():
 </form>
 <div id="waitlist-done" class="form-done" hidden><p class="kicker">You're on the list</p><h2>Thanks, <span class="who"></span>.</h2>
 <p>We'll email you as soon as a Full Access spot opens. In the meantime, the <a href="/pages/join-today">App Plan</a> gets you practice and fitness plans today from ${PRICE}/month.</p></div>
-<script src="/assets/forms.js" defer></script>"""
+<script src="{asset("forms.js")}" defer></script>"""
 
 
 def buy_button(plan, ghost=False, label=None, cls=""):
@@ -419,7 +442,7 @@ def render(text):
             .replace("{{SIGNUP_URL}}", SIGNUP_URL).replace("{{MONTHLY_URL}}", MONTHLY_URL)
             .replace("{{ANNUAL_URL}}", ANNUAL_URL).replace("{{ANNUAL_PRICE}}", str(ANNUAL_PRICE)).replace("{{ANNUAL_SAVE}}", str(ANNUAL_SAVE))
             .replace("{{FULL_PRICE}}", str(FULL_PRICE)).replace("{{WAITLIST}}", WAITLIST)
-            .replace("{{FULL_ACCESS}}", FULL_NOTE).replace("{{CDN}}", SHOP).replace("{{ART}}", ART).replace("{{SIGNUP_HOOK}}", SIGNUP_HOOK).replace("{{WAITLIST_HOOK}}", WAITLIST_HOOK).replace("{{STRIPE_MONTHLY}}", STRIPE_MONTHLY).replace("{{STRIPE_ANNUAL}}", STRIPE_ANNUAL)
+            .replace("{{FULL_ACCESS}}", FULL_NOTE).replace("{{CDN}}", SHOP).replace("{{ART}}", ART).replace("{{SIGNUP_HOOK}}", SIGNUP_HOOK).replace("{{WAITLIST_HOOK}}", WAITLIST_HOOK).replace("{{PDF_HOOK}}", PDF_HOOK).replace("{{STRIPE_MONTHLY}}", STRIPE_MONTHLY).replace("{{STRIPE_ANNUAL}}", STRIPE_ANNUAL)
             .replace("{{SIGNUP_FORM_MONTHLY}}", signup_form("monthly")).replace("{{SIGNUP_FORM_ANNUAL}}", signup_form("annual"))
             .replace("{{SIGNUP_FORM_CHOOSE}}", signup_form("monthly", "choose")).replace("{{SIGNUP_FORM_WELCOME}}", signup_form("monthly", "welcome"))
             .replace("{{BUY_MONTHLY}}", buy_button("monthly")).replace("{{BUY_ANNUAL}}", buy_button("annual", ghost=True))
@@ -449,7 +472,7 @@ def build():
     for p in pages:
         trail = [("Home", "/")] + ([(p["crumb"], p["path"])] if p["path"] != "/" else [])
         schema = {"@context": "https://schema.org", "@graph": ([WEBSITE] if p["path"] == "/" else []) + [ORG, SERVICE, crumbs(trail)] + p.get("schema", [])}
-        body = render(p["html"])
+        body = render(p["html"].replace("{{HERO_IMG}}", hero_img(p["hero"]) if p.get("hero") else ""))
         if p.get("faq"):
             body += '<h2>Common questions</h2>' + "".join(
                 f'<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in p["faq"].items())
@@ -466,7 +489,7 @@ def build():
                     groups.append(f'<section class="cat-block"><div class="cat-head"><h2><a href="/blogs/{key}">{name}</a></h2>'
                                   f'<p>{blurb}</p></div><div class="post-grid">{"".join(card(x) for x in items)}</div></section>')
             body = body.replace("<!--BLOG-->", "".join(groups))
-        doc = head(p["title"], p["description"], p["path"], schema) + header(p["path"])
+        doc = head(p["title"], p["description"], p["path"], schema, hero=p.get("hero")) + header(p["path"], p.get("landing", False))
         if p.get("noindex"):
             doc = doc.replace("<meta charset=\"utf-8\">", "<meta charset=\"utf-8\">\n<meta name=\"robots\" content=\"noindex\">", 1)
         doc += body if p.get("raw") else f'<article class="wrap page prose">{body}</article>'

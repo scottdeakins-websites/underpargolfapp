@@ -14,6 +14,12 @@ Static site for underpargolfapp.com, deployed by Netlify from `main` (publishes 
 - The survey can also be done first (join pages and the bottom of each landing page), then Stripe.
 - `src/assets/forms.js` waits for the Zapier send (2.5 s fallback). The spam trap field is `hp_field_x`.
 - Google Ads landing pages (noindex): `/pages/golf-practice-plan`, `/pages/golf-training-program`, `/pages/golf-coaching-app`.
+- Campaign attribution: `analytics.js` keeps utm_*/gclid in `up_attr` (last click) and `up_attr_first` for 90 days; `forms.js` sends them
+  to Zapier with the survey (joined to the payment by `ref`) and adds utm_* to the Stripe link.
+- A sale is only counted on `/pages/welcome` when `session_id` is a real Stripe one (`cs_live_…`/`cs_test_…`).
+- Free PDF form on the practice plan landing page posts to `PDF_HOOK` (Zapier, Mailchimp tag "Practice Plan PDF").
+- Never describe the annual plan as "2 months free": say $490 upfront, saves $98.
+- CSS/JS links are fingerprinted by the build and cached for a year; images for a week (see `netlify.toml`), so rename an image when you replace it.
 
 ## SEO
 - Old Shopify URLs are kept (`/pages/...`, `/blogs/<topic>/<post>`), so rankings carry over when the domain moves.
